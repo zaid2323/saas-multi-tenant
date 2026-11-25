@@ -1,6 +1,6 @@
 # Activité d’un SaaS multi-tenant
 
-Projet EMSI 2026–2027, Écosystème Big Data 2. Les données de démonstration sont synthétiques. Deux tenants, Atlas et Ocean, partagent Kafka et Spark. Leurs identifiants sont conservés dans les agrégats, les clés de dédoublonnage et le graphe.
+ Les données de démonstration sont synthétiques. Deux tenants, Atlas et Ocean, partagent Kafka et Spark. Leurs identifiants sont conservés dans les agrégats, les clés de dédoublonnage et le graphe.
 
 ```mermaid
 flowchart LR
