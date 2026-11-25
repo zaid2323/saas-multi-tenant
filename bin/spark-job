@@ -31,7 +31,9 @@ args=(
   --conf spark.hadoop.fs.s3a.aws.credentials.provider=org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider
 )
 if [[ "$1" == "graphx" ]]; then
-  exec /opt/spark/bin/spark-shell "${args[@]}" -i /project/jobs/graphx.scala </dev/null
+  printf ':load /project/jobs/graphx.scala\nSystem.exit(1)\n' |
+    /opt/spark/bin/spark-shell "${args[@]}" --name 06-GraphX
+  exit $?
 fi
 job=$1
 shift

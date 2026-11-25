@@ -117,4 +117,6 @@ Pour tester un événement provenant du SaaS, lancer `docker compose exec -T jup
 
 Les exemples de commandes utilisent PowerShell. Voir le [rapport PDF](docs/Rapport.pdf) pour les réponses théoriques et les résultats disponibles.
 
-Les [preuves d’exécution](docs/evidence/) incluent les interfaces Spark, les journaux et le plan physique. Le cluster de validation a utilisé Spark 3.5.0, Scala 2.13, Kafka 3.9.1 et un système de fichiers partagé. Pour recréer le rapport, générer l’historique avec la graine par défaut, installer ReportLab, puis lancer `python docs/build_report.py`.
+Les [preuves d’exécution](docs/evidence/) incluent les interfaces Spark, les journaux et le plan physique. Le batch initial, la reprise Kafka et la comparaison GraphFrames–GraphX ont été testés sur deux workers Spark 3.5.0 avec Scala 2.13 et un système de fichiers partagé. Delta 3.3.2 a été validé avec Spark 3.5.5 et Scala 2.12, les versions de l’image cible. Conserver cette version de Spark pour le pipeline Delta.
+
+Pour recréer le rapport, générer l’historique avec la graine par défaut, installer ReportLab, puis lancer `python docs/build_report.py`.

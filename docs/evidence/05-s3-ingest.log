@@ -1,0 +1,102 @@
+26/11/25 16:08:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 16:08:38 INFO SparkContext: Running Spark version 3.5.5
+26/11/25 16:08:38 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:08:38 INFO SparkContext: Java version 17.0.14
+26/11/25 16:08:38 INFO ResourceUtils: ==============================================================
+26/11/25 16:08:38 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 16:08:38 INFO ResourceUtils: ==============================================================
+26/11/25 16:08:38 INFO SparkContext: Submitted application: 04-05-ingest
+26/11/25 16:08:38 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 16:08:38 INFO ResourceProfile: Limiting resource is cpu
+26/11/25 16:08:38 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 16:08:38 INFO SecurityManager: Changing view acls to: root
+26/11/25 16:08:38 INFO SecurityManager: Changing modify acls to: root
+26/11/25 16:08:38 INFO SecurityManager: Changing view acls groups to:
+26/11/25 16:08:38 INFO SecurityManager: Changing modify acls groups to:
+26/11/25 16:08:38 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 16:08:38 INFO Utils: Successfully started service 'sparkDriver' on port 46141.
+26/11/25 16:08:38 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 16:08:39 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 16:08:39 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 16:08:39 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 16:08:39 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 16:08:39 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-cd9ca636-8e0f-4213-8204-755b553af3f6
+26/11/25 16:08:39 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 16:08:39 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-kafka.jar at spark://897b0a8459e7:46141/jars/spark-kafka.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-token.jar at spark://897b0a8459e7:46141/jars/spark-token.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/delta.jar at spark://897b0a8459e7:46141/jars/delta.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/delta-storage.jar at spark://897b0a8459e7:46141/jars/delta-storage.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/kafka.jar at spark://897b0a8459e7:46141/jars/kafka.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/pool.jar at spark://897b0a8459e7:46141/jars/pool.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-core.jar at spark://897b0a8459e7:46141/jars/aws-java-sdk-core.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-dynamodb.jar at spark://897b0a8459e7:46141/jars/aws-java-sdk-dynamodb.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-kms.jar at spark://897b0a8459e7:46141/jars/aws-java-sdk-kms.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-s3.jar at spark://897b0a8459e7:46141/jars/aws-java-sdk-s3.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-sts.jar at spark://897b0a8459e7:46141/jars/aws-java-sdk-sts.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/hadoop-aws.jar at spark://897b0a8459e7:46141/jars/hadoop-aws.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/jmespath-java.jar at spark://897b0a8459e7:46141/jars/jmespath-java.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO SparkContext: Added file file:///project/jobs/common.py at file:///project/jobs/common.py with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Copying /project/jobs/common.py to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/common.py
+26/11/25 16:08:39 INFO Executor: Starting executor ID driver on host 897b0a8459e7
+26/11/25 16:08:39 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:08:39 INFO Executor: Java version 17.0.14
+26/11/25 16:08:39 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/25 16:08:39 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@7303bc2 for default.
+26/11/25 16:08:39 INFO Executor: Fetching file:///project/jobs/common.py with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: /project/jobs/common.py has been previously copied to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/common.py
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-sts.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO TransportClientFactory: Successfully created connection to 897b0a8459e7/172.19.0.8:46141 after 30 ms (0 ms spent in bootstraps)
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-sts.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp12281976398308777706.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/aws-java-sdk-sts.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-dynamodb.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-dynamodb.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp10407321976269081584.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/aws-java-sdk-dynamodb.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/delta.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/delta.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp7872558264006692352.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/delta.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/delta-storage.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/delta-storage.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp17983971375116948841.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/delta-storage.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/spark-kafka.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/spark-kafka.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp11849248129433982414.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/spark-kafka.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-core.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-core.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp1443601379196201163.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/aws-java-sdk-core.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-s3.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-s3.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp10300270132483069145.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/aws-java-sdk-s3.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/hadoop-aws.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/hadoop-aws.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp12954286673919607345.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/hadoop-aws.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/jmespath-java.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/jmespath-java.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp14984534787072992144.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/jmespath-java.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/spark-token.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/spark-token.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp3449239890670215147.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/spark-token.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-kms.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/aws-java-sdk-kms.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp13535759837875126121.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/aws-java-sdk-kms.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/kafka.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/kafka.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp4910247789882747059.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/kafka.jar to class loader default
+26/11/25 16:08:39 INFO Executor: Fetching spark://897b0a8459e7:46141/jars/pool.jar with timestamp 1795622918449
+26/11/25 16:08:39 INFO Utils: Fetching spark://897b0a8459e7:46141/jars/pool.jar to /tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/fetchFileTemp4691838328687033537.tmp
+26/11/25 16:08:39 INFO Executor: Adding file:/tmp/spark-7b2bf8b0-1263-4122-9eea-f7c6f27498a7/userFiles-a9f1ad8b-b4ec-4303-82cd-04e59d68336d/pool.jar to class loader default
+26/11/25 16:08:39 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43493.
+26/11/25 16:08:39 INFO NettyBlockTransferService: Server created on 897b0a8459e7:43493
+26/11/25 16:08:39 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 16:08:39 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 897b0a8459e7, 43493, None)
+26/11/25 16:08:39 INFO BlockManagerMasterEndpoint: Registering block manager 897b0a8459e7:43493 with 434.4 MiB RAM, BlockManagerId(driver, 897b0a8459e7, 43493, None)
+26/11/25 16:08:39 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 897b0a8459e7, 43493, None)
+26/11/25 16:08:39 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 897b0a8459e7, 43493, None)
+26/11/25 16:08:42 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/11/25 16:08:45 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 16:08:46 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 16:08:47 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/11/25 16:08:47 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+{"id": "0acce713-94ca-4d24-8232-39705a3b1fc9", "runId": "e9b99255-132e-47b5-a820-4ca58f1cbd5b", "name": "bronze", "timestamp": "2026-11-25T16:08:48.827Z", "batchId": 0, "numInputRows": 7002, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 1152.5925925925926, "durationMs": {"addBatch": 4791, "commitOffsets": 278, "getBatch": 32, "latestOffset": 85, "queryPlanning": 655, "triggerExecution": 6074, "walCommit": 172}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": null, "endOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "latestOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "numInputRows": 7002, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 1152.5925925925926, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/bronze/orders_raw]", "numOutputRows": -1}}
+{"id": "f8c672a1-f84f-448c-a826-ffc54b3e5eba", "runId": "79467a1d-8d92-42dd-9098-a531d3b1c757", "name": "silver", "timestamp": "2026-11-25T16:08:48.834Z", "batchId": 0, "numInputRows": 7002, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 537.9119612814013, "durationMs": {"addBatch": 11750, "commitOffsets": 224, "getBatch": 31, "latestOffset": 76, "queryPlanning": 704, "triggerExecution": 13017, "walCommit": 156}, "eventTime": {"avg": "2026-11-25T14:06:33.050Z", "max": "2026-11-25T16:11:33.400Z", "min": "2026-11-25T13:48:30.724Z", "watermark": "1970-01-01T00:00:00.000Z"}, "stateOperators": [{"operatorName": "dedupeWithinWatermark", "numRowsTotal": 6871, "numRowsUpdated": 6871, "allUpdatesTimeMs": 599, "numRowsRemoved": 0, "allRemovalsTimeMs": 10, "commitTimeMs": 722, "memoryUsedBytes": 1406376, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 0, "numDroppedDuplicateRows": 131, "stateOnCurrentVersionSizeBytes": 1405800}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": null, "endOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "latestOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "numInputRows": 7002, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 537.9119612814013, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/orders_clean]", "numOutputRows": -1}}
+{"id": "f8c672a1-f84f-448c-a826-ffc54b3e5eba", "runId": "79467a1d-8d92-42dd-9098-a531d3b1c757", "name": "silver", "timestamp": "2026-11-25T16:09:01.861Z", "batchId": 1, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "durationMs": {"addBatch": 1685, "commitOffsets": 188, "getBatch": 0, "latestOffset": 6, "queryPlanning": 228, "triggerExecution": 2371, "walCommit": 231}, "eventTime": {"watermark": "2026-11-25T16:01:33.400Z"}, "stateOperators": [{"operatorName": "dedupeWithinWatermark", "numRowsTotal": 2, "numRowsUpdated": 0, "allUpdatesTimeMs": 115, "numRowsRemoved": 6869, "allRemovalsTimeMs": 153, "commitTimeMs": 667, "memoryUsedBytes": 1538400, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 4, "loadedMapCacheMissCount": 0, "numDroppedDuplicateRows": 0, "stateOnCurrentVersionSizeBytes": 131768}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "endOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "latestOffset": {"orders": {"2": 2320, "1": 2276, "0": 2406}}, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[s3a://lake/silver/orders_clean]", "numOutputRows": -1}}

@@ -1,0 +1,2 @@
+kafka-consumer-groups.sh --bootstrap-server kafka:9092 --all-groups --describe
+Code de sortie : 0

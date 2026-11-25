@@ -56,6 +56,10 @@ def evidence(name, caption):
         body(f"Capture à fournir – {caption}.")
 
 
+def has_proof(name):
+    return (EVIDENCE / name).is_file()
+
+
 def excerpt(name, starts, limit=5):
     file = ARTIFACTS / name
     if not file.exists():
@@ -84,7 +88,7 @@ body("Hadoop MapReduce matérialise les résultats intermédiaires entre jobs, c
      "Structured Streaming maintient un état et produit des agrégats incrémentaux.")
 evidence("spark-master.png", "Spark Master et deux Workers actifs")
 excerpt("01-cluster.log", ("{'version'",))
-body("Les mesures de validation jointes ont été réalisées avec l’image Spark 3.5.0 / Scala 2.13 disponible localement et un stockage de test partagé. Le déploiement cible utilise Spark 3.5.5 / Scala 2.12 et MinIO.")
+body("Le batch initial, la reprise Kafka et les graphes ont été mesurés sur deux workers Spark 3.5.0 / Scala 2.13 avec un stockage partagé. La validation Delta utilise Spark 3.5.5 / Scala 2.12, comme l’image cible.")
 story.append(PageBreak())
 
 title("Historique et analyse structurée")
@@ -141,6 +145,12 @@ body("Un watermark de dix minutes suit le maximum d’event_time observé. Si le
      "12 h 20 UTC, un événement daté de 12 h 05 UTC peut être écarté du calcul fenêtré par le watermark "
      "de 12 h 10 UTC. Le payload demeure en Bronze. La sonde late-event.py produit trois lots et permet "
      "de confronter l’offset publié aux métriques du watermark.")
+if has_proof("late-event.json"):
+    late = json.loads((EVIDENCE / "late-event.json").read_text(encoding="utf-8"))
+    body(f"La sonde réelle à l’offset {late['offset']} de la partition {late['partition']} porte une heure "
+         f"d’événement de {late['event_time'][11:19]} UTC, quinze minutes derrière le maximum "
+         f"de {late['max_event_time'][11:19]} UTC. Le watermark à {late['previous_watermark'][11:19]} UTC "
+         "a écarté la ligne Silver. Bronze a conservé le message.")
 evidence("stream-console.png", "Micro-batches du sink console")
 
 section("5. Pipeline de production")
@@ -170,7 +180,21 @@ for name in ("before", "after"):
         body(f"Mesure {name} : {data['bronze']} enregistrements Bronze, {data['silver']} enregistrements Silver.")
         if data.get("kafka_to_bronze_batch_ms_p50_p95"):
             body(f"Délais Kafka → début de lot Bronze (p50, p95) en ms : {data['kafka_to_bronze_batch_ms_p50_p95']}.")
-evidence("delta-history.png", "Historique Delta Gold")
+if has_proof("recovery-after.json") and has_proof("kafka-end-offsets.txt"):
+    body("Les trois offsets de fin relevés auprès du broker correspondent aux derniers offsets Bronze "
+         "augmentés d’une unité. La reprise a traité 2 501 enregistrements supplémentaires. "
+         "Les groupes Spark n’avaient aucun offset Kafka validé dans la sortie de l’outil Kafka.")
+if has_proof("delta-history.png"):
+    evidence("delta-history.png", "Historique Delta Gold")
+elif has_proof("05-delta-history.log"):
+    body("Le journal 05-delta-history.log contient les données Gold et le résultat de DESCRIBE HISTORY "
+         "validés avec Spark 3.5.5 et Delta 3.3.2.")
+else:
+    evidence("delta-history.png", "Historique Delta Gold")
+if has_proof("minio-lake.txt"):
+    body("La liste récursive minio-lake.txt consigne les objets Bronze, Silver et Gold écrits dans MinIO "
+         "avec l’image Spark 3.5.5. Les Parquet du graphe ont été calculés sur le cluster de validation, "
+         "puis copiés dans graph_analysis. MinIO et mc ont été compilés depuis les révisions épinglées sur D:.")
 story.append(PageBreak())
 
 title("Analyse des graphes")
@@ -212,10 +236,14 @@ body("Les journaux Spark donnent inputRowsPerSecond, processedRowsPerSecond, dur
      "eventTime. Ils servent à documenter le débit et la durée de traitement par micro-batch. "
      "Le README répertorie les commandes pour la liste MinIO, DESCRIBE HISTORY et les groupes Kafka. "
      "Les chiffres du jeu de référence sont distingués des mesures d’exécution.")
-body("La saturation du disque Windows C: a interrompu Docker. Les preuves d’exécution disponibles "
-     "couvrent le cluster de validation, le batch, le streaming console, le lot initial Bronze "
-     "et les résultats GraphFrames affichés. La reprise complète, les vérifications MinIO et Delta, "
-     "l’algorithme GraphX et la comparaison des degrés restent à valider sur la configuration cible.")
+pending = [label for name, label in [
+    ("recovery-after.json", "contrôle après reprise"),
+    ("minio-lake.txt", "écritures et inspection MinIO"),
+    ("05-delta-history.log", "table et historique Delta"),
+    ("06-graphx.log", "exécution GraphX et comparaison des degrés"),
+] if not has_proof(name)]
+if pending:
+    body("Vérifications restantes : " + ", ".join(pending) + ".")
 document = SimpleDocTemplate(str(ROOT / "docs" / "Rapport.pdf"), title="Plateforme Big Data pour un SaaS multi-tenant")
 
 

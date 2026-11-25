@@ -1,0 +1,33 @@
+{
+  "bronze": 7001,
+  "bronze_unique": 7001,
+  "silver": 6864,
+  "silver_unique": 6864,
+  "partitions": [
+    {
+      "partition": 0,
+      "minimum": 0,
+      "maximum": 2405,
+      "records": 2406,
+      "distinct_offsets": 2406
+    },
+    {
+      "partition": 1,
+      "minimum": 0,
+      "maximum": 2275,
+      "records": 2276,
+      "distinct_offsets": 2276
+    },
+    {
+      "partition": 2,
+      "minimum": 0,
+      "maximum": 2318,
+      "records": 2319,
+      "distinct_offsets": 2319
+    }
+  ],
+  "kafka_to_bronze_batch_ms_p50_p95": [
+    250039,
+    5847620
+  ]
+}

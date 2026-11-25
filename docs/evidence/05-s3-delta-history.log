@@ -1,0 +1,121 @@
+26/11/25 16:10:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 16:10:13 INFO SparkContext: Running Spark version 3.5.5
+26/11/25 16:10:13 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:10:13 INFO SparkContext: Java version 17.0.14
+26/11/25 16:10:13 INFO ResourceUtils: ==============================================================
+26/11/25 16:10:13 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 16:10:13 INFO ResourceUtils: ==============================================================
+26/11/25 16:10:13 INFO SparkContext: Submitted application: 04-05-history
+26/11/25 16:10:13 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 16:10:13 INFO ResourceProfile: Limiting resource is cpu
+26/11/25 16:10:13 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 16:10:13 INFO SecurityManager: Changing view acls to: root
+26/11/25 16:10:13 INFO SecurityManager: Changing modify acls to: root
+26/11/25 16:10:13 INFO SecurityManager: Changing view acls groups to:
+26/11/25 16:10:13 INFO SecurityManager: Changing modify acls groups to:
+26/11/25 16:10:13 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 16:10:14 INFO Utils: Successfully started service 'sparkDriver' on port 37379.
+26/11/25 16:10:14 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 16:10:14 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 16:10:14 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 16:10:14 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 16:10:14 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 16:10:14 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-59028169-9c02-421a-b985-4b1326f2ebb6
+26/11/25 16:10:14 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 16:10:14 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-kafka.jar at spark://897b0a8459e7:37379/jars/spark-kafka.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-token.jar at spark://897b0a8459e7:37379/jars/spark-token.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/delta.jar at spark://897b0a8459e7:37379/jars/delta.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/delta-storage.jar at spark://897b0a8459e7:37379/jars/delta-storage.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/kafka.jar at spark://897b0a8459e7:37379/jars/kafka.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/pool.jar at spark://897b0a8459e7:37379/jars/pool.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-core.jar at spark://897b0a8459e7:37379/jars/aws-java-sdk-core.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-dynamodb.jar at spark://897b0a8459e7:37379/jars/aws-java-sdk-dynamodb.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-kms.jar at spark://897b0a8459e7:37379/jars/aws-java-sdk-kms.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-s3.jar at spark://897b0a8459e7:37379/jars/aws-java-sdk-s3.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-sts.jar at spark://897b0a8459e7:37379/jars/aws-java-sdk-sts.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/hadoop-aws.jar at spark://897b0a8459e7:37379/jars/hadoop-aws.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/jmespath-java.jar at spark://897b0a8459e7:37379/jars/jmespath-java.jar with timestamp 1795623013414
+26/11/25 16:10:14 INFO SparkContext: Added file file:///project/jobs/common.py at file:///project/jobs/common.py with timestamp 1795623013414
+26/11/25 16:10:14 INFO Utils: Copying /project/jobs/common.py to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/common.py
+26/11/25 16:10:14 INFO Executor: Starting executor ID driver on host 897b0a8459e7
+26/11/25 16:10:14 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:10:14 INFO Executor: Java version 17.0.14
+26/11/25 16:10:14 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/25 16:10:14 INFO Executor: Created or updated repl class loader org.apache.spark.util.MutableURLClassLoader@4edbe73 for default.
+26/11/25 16:10:14 INFO Executor: Fetching file:///project/jobs/common.py with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: /project/jobs/common.py has been previously copied to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/common.py
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/delta.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO TransportClientFactory: Successfully created connection to 897b0a8459e7/172.19.0.8:37379 after 57 ms (0 ms spent in bootstraps)
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/delta.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp7472762620371265075.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/delta.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/spark-token.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/spark-token.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp882493898183162669.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/spark-token.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/kafka.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/kafka.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp14008385669433516157.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/kafka.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/spark-kafka.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/spark-kafka.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp17274975873938572717.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/spark-kafka.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/pool.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/pool.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp13211884932371085008.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/pool.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-sts.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-sts.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp7489549288223340254.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/aws-java-sdk-sts.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/delta-storage.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/delta-storage.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp15301383309355227527.tmp
+26/11/25 16:10:15 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/delta-storage.jar to class loader default
+26/11/25 16:10:15 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-kms.jar with timestamp 1795623013414
+26/11/25 16:10:15 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-kms.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp1871483726409946236.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/aws-java-sdk-kms.jar to class loader default
+26/11/25 16:10:16 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-core.jar with timestamp 1795623013414
+26/11/25 16:10:16 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-core.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp7452715867857313193.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/aws-java-sdk-core.jar to class loader default
+26/11/25 16:10:16 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-s3.jar with timestamp 1795623013414
+26/11/25 16:10:16 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-s3.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp7651037372853761318.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/aws-java-sdk-s3.jar to class loader default
+26/11/25 16:10:16 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-dynamodb.jar with timestamp 1795623013414
+26/11/25 16:10:16 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/aws-java-sdk-dynamodb.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp13863909310579737448.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/aws-java-sdk-dynamodb.jar to class loader default
+26/11/25 16:10:16 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/jmespath-java.jar with timestamp 1795623013414
+26/11/25 16:10:16 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/jmespath-java.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp7662963293764710426.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/jmespath-java.jar to class loader default
+26/11/25 16:10:16 INFO Executor: Fetching spark://897b0a8459e7:37379/jars/hadoop-aws.jar with timestamp 1795623013414
+26/11/25 16:10:16 INFO Utils: Fetching spark://897b0a8459e7:37379/jars/hadoop-aws.jar to /tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/fetchFileTemp11394034264783455820.tmp
+26/11/25 16:10:16 INFO Executor: Adding file:/tmp/spark-e70805ce-8562-4d35-9207-1186caed9fa7/userFiles-0443a078-2af3-4242-a8cf-3e5f05d7ef75/hadoop-aws.jar to class loader default
+26/11/25 16:10:16 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 37299.
+26/11/25 16:10:16 INFO NettyBlockTransferService: Server created on 897b0a8459e7:37299
+26/11/25 16:10:16 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 16:10:16 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 897b0a8459e7, 37299, None)
+26/11/25 16:10:16 INFO BlockManagerMasterEndpoint: Registering block manager 897b0a8459e7:37299 with 434.4 MiB RAM, BlockManagerId(driver, 897b0a8459e7, 37299, None)
+26/11/25 16:10:16 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 897b0a8459e7, 37299, None)
+26/11/25 16:10:16 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 897b0a8459e7, 37299, None)
+26/11/25 16:10:22 WARN MetricsConfig: Cannot locate configuration: tried hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
+26/11/25 16:10:41 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
++---------+----------+------------------------------------------+------+-------+
+|tenant_id|city      |window                                    |orders|ca_mad |
++---------+----------+------------------------------------------+------+-------+
+|ocean    |Casablanca|{2026-11-25 13:50:00, 2026-11-25 14:00:00}|7     |1009.72|
+|ocean    |Marrakech |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|1     |213.63 |
+|atlas    |Casablanca|{2026-11-25 13:50:00, 2026-11-25 14:00:00}|11    |1738.56|
+|ocean    |Fès       |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|8     |1293.38|
+|atlas    |Rabat     |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|5     |1189.52|
+|ocean    |Tanger    |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|6     |969.61 |
+|ocean    |Rabat     |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|4     |581.53 |
+|atlas    |Marrakech |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|5     |814.28 |
+|atlas    |Tanger    |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|4     |1010.95|
+|atlas    |Fès       |{2026-11-25 13:50:00, 2026-11-25 14:00:00}|5     |778.75 |
+|atlas    |Fès       |{2026-11-25 13:40:00, 2026-11-25 13:50:00}|1     |216.15 |
+|atlas    |Rabat     |{2026-11-25 13:40:00, 2026-11-25 13:50:00}|1     |220.31 |
+|atlas    |Casablanca|{2026-11-25 13:40:00, 2026-11-25 13:50:00}|1     |223.41 |
+|ocean    |Tanger    |{2026-11-25 13:40:00, 2026-11-25 13:50:00}|1     |0.00   |
++---------+----------+------------------------------------------+------+-------+
+
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+
+|version|timestamp          |userId|userName|operation       |operationParameters                                                                  |job |notebook|clusterId|readVersion|isolationLevel|isBlindAppend|operationMetrics                                                                       |userMetadata|engineInfo                         |
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+
+|1      |2026-11-25 16:10:01|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 0491b51f-c79e-4126-8d84-7c53b5b8b95a, epochId -> 1}|NULL|NULL    |NULL     |0          |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 14, numOutputBytes -> 8049, numAddedFiles -> 4}|NULL        |Apache-Spark/3.5.5 Delta-Lake/3.3.2|
+|0      |2026-11-25 16:09:43|NULL  |NULL    |STREAMING UPDATE|{outputMode -> Append, queryId -> 0491b51f-c79e-4126-8d84-7c53b5b8b95a, epochId -> 0}|NULL|NULL    |NULL     |NULL       |Serializable  |true         |{numRemovedFiles -> 0, numOutputRows -> 0, numOutputBytes -> 892, numAddedFiles -> 0}  |NULL        |Apache-Spark/3.5.5 Delta-Lake/3.3.2|
++-------+-------------------+------+--------+----------------+-------------------------------------------------------------------------------------+----+--------+---------+-----------+--------------+-------------+---------------------------------------------------------------------------------------+------------+-----------------------------------+

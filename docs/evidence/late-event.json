@@ -1,0 +1,10 @@
+{
+  "order_id": "ORD-1795622310260380401-000000000",
+  "partition": 2,
+  "offset": 2319,
+  "event_time": "2026-11-25T15:56:33.400000+00:00",
+  "max_event_time": "2026-11-25T16:11:33.400000+00:00",
+  "previous_watermark": "2026-11-25T16:01:33.400Z",
+  "num_rows_dropped_by_watermark": 1,
+  "bronze_rows_in_same_run": 1
+}

@@ -1,0 +1,261 @@
+docker.exe : 26/11/25 16:09:36 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using
+builtin-java classes where applicable
+Au caractère Ligne:3 : 1
++ & $d run --rm --name saas-minio-batch-validation --network saas-check ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (26/11/25 16:09:...here applicable:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+26/11/25 16:09:39 INFO SparkContext: Running Spark version 3.5.5
+26/11/25 16:09:39 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:09:39 INFO SparkContext: Java version 17.0.14
+26/11/25 16:09:39 INFO ResourceUtils: ==============================================================
+26/11/25 16:09:39 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 16:09:39 INFO ResourceUtils: ==============================================================
+26/11/25 16:09:39 INFO SparkContext: Submitted application: 03-DataFrame et SQL
+26/11/25 16:09:39 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores,
+amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap,
+amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 16:09:39 INFO ResourceProfile: Limiting resource is cpu
+26/11/25 16:09:39 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 16:09:39 INFO SecurityManager: Changing view acls to: root
+26/11/25 16:09:39 INFO SecurityManager: Changing modify acls to: root
+26/11/25 16:09:39 INFO SecurityManager: Changing view acls groups to:
+26/11/25 16:09:39 INFO SecurityManager: Changing modify acls groups to:
+26/11/25 16:09:40 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view
+permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify
+permissions: EMPTY
+26/11/25 16:09:40 INFO Utils: Successfully started service 'sparkDriver' on port 41165.
+26/11/25 16:09:40 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 16:09:41 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 16:09:41 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting
+topology information
+26/11/25 16:09:41 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 16:09:41 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 16:09:41 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-8b29ada9-68a2-4a4a-9b8d-c924841c90fd
+26/11/25 16:09:41 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 16:09:41 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-kafka.jar at
+spark://d7b360cd8ac9:41165/jars/spark-kafka.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/spark-token.jar at
+spark://d7b360cd8ac9:41165/jars/spark-token.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/target-deps/delta.jar at
+spark://d7b360cd8ac9:41165/jars/delta.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/delta-storage.jar at
+spark://d7b360cd8ac9:41165/jars/delta-storage.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/kafka.jar at
+spark://d7b360cd8ac9:41165/jars/kafka.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/pool.jar at
+spark://d7b360cd8ac9:41165/jars/pool.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-core.jar at
+spark://d7b360cd8ac9:41165/jars/aws-java-sdk-core.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-dynamodb.jar at
+spark://d7b360cd8ac9:41165/jars/aws-java-sdk-dynamodb.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-kms.jar at
+spark://d7b360cd8ac9:41165/jars/aws-java-sdk-kms.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-s3.jar at
+spark://d7b360cd8ac9:41165/jars/aws-java-sdk-s3.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/aws-java-sdk-sts.jar at
+spark://d7b360cd8ac9:41165/jars/aws-java-sdk-sts.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/hadoop-aws.jar at
+spark://d7b360cd8ac9:41165/jars/hadoop-aws.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added JAR file:///project/artifacts/s3-deps/jmespath-java.jar at
+spark://d7b360cd8ac9:41165/jars/jmespath-java.jar with timestamp 1795622979586
+26/11/25 16:09:41 INFO SparkContext: Added file file:///project/jobs/common.py at file:///project/jobs/common.py with
+timestamp 1795622979586
+26/11/25 16:09:41 INFO Utils: Copying /project/jobs/common.py to
+/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/common.py
+26/11/25 16:09:41 INFO Executor: Starting executor ID driver on host d7b360cd8ac9
+26/11/25 16:09:41 INFO Executor: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 16:09:41 INFO Executor: Java version 17.0.14
+26/11/25 16:09:41 INFO Executor: Starting executor with user classpath (userClassPathFirst = false): ''
+26/11/25 16:09:41 INFO Executor: Created or updated repl class loader
+org.apache.spark.util.MutableURLClassLoader@1d600b14 for default.
+26/11/25 16:09:41 INFO Executor: Fetching file:///project/jobs/common.py with timestamp 1795622979586
+26/11/25 16:09:41 INFO Utils: /project/jobs/common.py has been previously copied to
+/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/common.py
+26/11/25 16:09:41 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/spark-kafka.jar with timestamp 1795622979586
+26/11/25 16:09:42 INFO TransportClientFactory: Successfully created connection to d7b360cd8ac9/172.19.0.10:41165 after
+97 ms (0 ms spent in bootstraps)
+26/11/25 16:09:42 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/spark-kafka.jar to /tmp/spark-646b7263-9dde-4e28
+-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp11443878291177766376.tmp
+26/11/25 16:09:42 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/spark-kafka.jar to
+class loader default
+26/11/25 16:09:42 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-kms.jar with timestamp
+1795622979586
+26/11/25 16:09:42 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-kms.jar to /tmp/spark-646b7263-9dde
+-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp775488685001010227.tmp
+26/11/25 16:09:42 INFO Executor: Adding file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4e
+e1-80bc-62aaa4ae7b38/aws-java-sdk-kms.jar to class loader default
+26/11/25 16:09:42 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-dynamodb.jar with timestamp
+1795622979586
+26/11/25 16:09:42 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-dynamodb.jar to /tmp/spark-646b7263
+-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp17267812711588054588.tmp
+26/11/25 16:09:42 INFO Executor: Adding file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4e
+e1-80bc-62aaa4ae7b38/aws-java-sdk-dynamodb.jar to class loader default
+26/11/25 16:09:42 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/kafka.jar with timestamp 1795622979586
+26/11/25 16:09:42 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/kafka.jar to /tmp/spark-646b7263-9dde-4e28-9867-
+8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp13578808955788704033.tmp
+26/11/25 16:09:42 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/kafka.jar to class
+loader default
+26/11/25 16:09:42 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/delta.jar with timestamp 1795622979586
+26/11/25 16:09:42 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/delta.jar to /tmp/spark-646b7263-9dde-4e28-9867-
+8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp56037333258977405.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/delta.jar to class
+loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-sts.jar with timestamp
+1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-sts.jar to /tmp/spark-646b7263-9dde
+-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp9658575777769354274.tmp
+26/11/25 16:09:43 INFO Executor: Adding file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4e
+e1-80bc-62aaa4ae7b38/aws-java-sdk-sts.jar to class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/delta-storage.jar with timestamp
+1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/delta-storage.jar to /tmp/spark-646b7263-9dde-4e
+28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp13663774250071631167.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/delta-storage.jar
+to class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/spark-token.jar with timestamp 1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/spark-token.jar to /tmp/spark-646b7263-9dde-4e28
+-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp6842191486586917801.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/spark-token.jar to
+class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-s3.jar with timestamp
+1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-s3.jar to /tmp/spark-646b7263-9dde-
+4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp16737436213189356138.tmp
+26/11/25 16:09:43 INFO Executor: Adding file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4e
+e1-80bc-62aaa4ae7b38/aws-java-sdk-s3.jar to class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-core.jar with timestamp
+1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/aws-java-sdk-core.jar to /tmp/spark-646b7263-9dd
+e-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp17266168910150733167.tmp
+26/11/25 16:09:43 INFO Executor: Adding file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4e
+e1-80bc-62aaa4ae7b38/aws-java-sdk-core.jar to class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/pool.jar with timestamp 1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/pool.jar to /tmp/spark-646b7263-9dde-4e28-9867-8
+293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp13341481251313899407.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/pool.jar to class
+loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/jmespath-java.jar with timestamp
+1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/jmespath-java.jar to /tmp/spark-646b7263-9dde-4e
+28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp3294470942948725428.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/jmespath-java.jar
+to class loader default
+26/11/25 16:09:43 INFO Executor: Fetching spark://d7b360cd8ac9:41165/jars/hadoop-aws.jar with timestamp 1795622979586
+26/11/25 16:09:43 INFO Utils: Fetching spark://d7b360cd8ac9:41165/jars/hadoop-aws.jar to /tmp/spark-646b7263-9dde-4e28-
+9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/fetchFileTemp2156242146054740627.tmp
+26/11/25 16:09:43 INFO Executor: Adding
+file:/tmp/spark-646b7263-9dde-4e28-9867-8293ca7ed940/userFiles-d65a3bbd-ffbd-4ee1-80bc-62aaa4ae7b38/hadoop-aws.jar to
+class loader default
+26/11/25 16:09:43 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService'
+on port 44539.
+26/11/25 16:09:43 INFO NettyBlockTransferService: Server created on d7b360cd8ac9:44539
+26/11/25 16:09:43 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication
+policy
+26/11/25 16:09:43 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, d7b360cd8ac9, 44539, None)
+26/11/25 16:09:43 INFO BlockManagerMasterEndpoint: Registering block manager d7b360cd8ac9:44539 with 434.4 MiB RAM,
+BlockManagerId(driver, d7b360cd8ac9, 44539, None)
+26/11/25 16:09:43 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, d7b360cd8ac9, 44539, None)
+26/11/25 16:09:43 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, d7b360cd8ac9, 44539, None)
+26/11/25 16:09:48 WARN MetricsConfig: Cannot locate configuration: tried
+hadoop-metrics2-s3a-file-system.properties,hadoop-metrics2.properties
++----------+---------+
+|      city|   ca_mad|
++----------+---------+
+|Casablanca|583403.49|
+|       Fès|575916.75|
+| Marrakech|581443.80|
+|     Rabat|571548.36|
+|    Tanger|571791.19|
++----------+---------+
+
+DataFrame secondes 14.544950872999834
++----------+---------+
+|      city|   ca_mad|
++----------+---------+
+|Casablanca|583403.49|
+|       Fès|575916.75|
+| Marrakech|581443.80|
+|     Rabat|571548.36|
+|    Tanger|571791.19|
++----------+---------+
+
+SQL secondes 1.9144817769999918
+== Parsed Logical Plan ==
+'Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull('distance_km) THEN cast(null as string) WHEN ('distance_km < 2) THEN court WHEN ('distance_km <= 5) THEN moyen ELSE long END AS distance_band#168]
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140]
+   +- Join LeftOuter, (restaurant_id#2 = restaurant_id#135)
+      :- Filter ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (distance_km#9 >= cast(0 as double)))
+      :  +- Filter atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)
+      :     +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+      +- ResolvedHint (strategy=broadcast)
+         +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+            +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Analyzed Logical Plan ==
+restaurant_id: string, tenant_id: string, order_id: string, customer_id: string, city: string, status: string, courier_id: string, amount_mad: decimal(12,2), items_count: int, distance_km: double, event_time: timestamp, name: string, category: string, latitude: double, longitude: double, distance_band: string
+Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN cast(null as string) WHEN (distance_km#9 < cast(2 as double)) THEN court WHEN (distance_km#9 <= cast(5 as double)) THEN moyen ELSE long END AS distance_band#168]
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140]
+   +- Join LeftOuter, (restaurant_id#2 = restaurant_id#135)
+      :- Filter ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (distance_km#9 >= cast(0 as double)))
+      :  +- Filter atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)
+      :     +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+      +- ResolvedHint (strategy=broadcast)
+         +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+            +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Optimized Logical Plan ==
+Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN null WHEN (distance_km#9 < 2.0) THEN court WHEN (distance_km#9 <= 5.0) THEN moyen ELSE long END AS distance_band#168]
++- Join LeftOuter, (restaurant_id#2 = restaurant_id#135), rightHint=(strategy=broadcast)
+   :- Filter ((isnotnull(amount_mad#7) AND isnotnull(distance_km#9)) AND (atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9) AND ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= 0.00)) AND (distance_km#9 >= 0.0))))
+   :  +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+   +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+      +- Filter isnotnull(restaurant_id#135)
+         +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN null WHEN (distance_km#9 < 2.0) THEN court WHEN (distance_km#9 <= 5.0) THEN moyen ELSE long END AS distance_band#168]
+   +- BroadcastHashJoin [restaurant_id#2], [restaurant_id#135], LeftOuter, BuildRight, false
+      :- Filter (((((isnotnull(amount_mad#7) AND isnotnull(distance_km#9)) AND atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)) AND status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED)) AND (amount_mad#7 >= 0.00)) AND (distance_km#9 >= 0.0))
+      :  +- FileScan json [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] Batched: false, DataFilters: [isnotnull(amount_mad#7), isnotnull(distance_km#9), atleastnnonnulls(8, tenant_id#0, order_id#1, ..., Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/history/orders_history.jsonl], PartitionFilters: [], PushedFilters: [IsNotNull(amount_mad), IsNotNull(distance_km), In(status, [CANCELLED,CREATED,DELIVERED,PICKED_UP..., ReadSchema: struct<tenant_id:string,order_id:string,restaurant_id:string,customer_id:string,city:string,statu...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=345]
+         +- Filter isnotnull(restaurant_id#135)
+            +- FileScan json [restaurant_id#135,name#136,category#138,latitude#139,longitude#140] Batched: false, DataFilters: [isnotnull(restaurant_id#135)], Format: JSON, Location: InMemoryFileIndex(1 paths)[s3a://lake/bronze/reference/restaurants.json], PartitionFilters: [], PushedFilters: [IsNotNull(restaurant_id)], ReadSchema: struct<restaurant_id:string,name:string,category:string,latitude:double,longitude:double>
+
++----------+--------+---------------+
+|      city|category|sum(amount_mad)|
++----------+--------+---------------+
+|       Fès|   tacos|      140838.52|
+| Marrakech|   tacos|      143689.86|
+|     Rabat|   tacos|      147026.34|
+|Casablanca|   pizza|      155219.82|
+|     Rabat|marocain|      143558.82|
+| Marrakech|   pizza|      147604.76|
+|    Tanger|marocain|      147018.01|
+|     Rabat|   pizza|      143251.45|
+|Casablanca|   tacos|      151251.76|
+|       Fès|marocain|      139005.47|
+|    Tanger|   tacos|      139583.69|
+|Casablanca|   sushi|      137415.28|
+| Marrakech|   sushi|      149687.60|
+|    Tanger|   sushi|      140478.62|
+|       Fès|   pizza|      152327.12|
+|       Fès|   sushi|      143745.64|
+|     Rabat|   sushi|      137711.75|
+|    Tanger|   pizza|      144710.87|
+| Marrakech|marocain|      140461.58|
+|Casablanca|marocain|      139516.63|
++----------+--------+---------------+
+
+UDF [Row(band='court', count=7044), Row(band='long', count=28246), Row(band='moyen', count=14710)] secondes 3.2467531390000204
+Catalyst [Row(band='court', count=7044), Row(band='long', count=28246), Row(band='moyen', count=14710)] secondes 1.181284407000021

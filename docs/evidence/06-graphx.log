@@ -1,0 +1,235 @@
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+Welcome to
+      ____              __
+     / __/__  ___ _____/ /__
+    _\ \/ _ \/ _ `/ __/  '_/
+   /___/ .__/\_,_/_/ /_/\_\   version 3.5.0
+      /_/
+
+Using Scala version 2.13.8 (OpenJDK 64-Bit Server VM, Java 11.0.32.1)
+Type in expressions to have them evaluated.
+Type :help for more information.
+26/11/25 15:50:32 WARN jline: Unable to create a system terminal, creating a dumb terminal (enable debug logging for more information)
+26/11/25 15:51:32 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 15:51:48 WARN Utils: Service 'SparkUI' could not bind on port 4040. Attempting port 4041.
+Spark context Web UI available at http://jupyter:4041
+Spark context available as 'sc' (master = spark://spark-master:7077, app id = app-20261125155155-0005).
+Spark session available as 'spark'.
+
+scala> val args: Array[String] = Array()
+Loading /project/jobs/graphx.scala...
+import org.apache.spark.graphx.{Edge, Graph, VertexId}
+import org.apache.spark.sql.functions._
+import org.apache.spark.storage.StorageLevel
+val root: String = file:///project/artifacts/test-lake/gold/graph_analysis
+def analyze(): Unit
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
++---------+----------------+--------+---------+------+---------+------------------+
+|vertex_id|id              |type    |tenant_id|degree|component|pagerank          |
++---------+----------------+--------+---------+------+---------+------------------+
+|2301     |ocean:resource:1|resource|ocean    |4     |2101     |2.6230465241602303|
+|1301     |atlas:resource:1|resource|atlas    |4     |1101     |2.623046524160229 |
+|2203     |ocean:role:3    |role    |ocean    |5     |2101     |1.5695167954014733|
+|1203     |atlas:role:3    |role    |atlas    |5     |1101     |1.5695167954014728|
+|2304     |ocean:resource:4|resource|ocean    |1     |2101     |1.20593452487875  |
+|1304     |atlas:resource:4|resource|atlas    |1     |1101     |1.2059345248787496|
+|2201     |ocean:role:1    |role    |ocean    |4     |2101     |1.1114603915933179|
+|2202     |ocean:role:2    |role    |ocean    |4     |2101     |1.1114603915933179|
+|2204     |ocean:role:4    |role    |ocean    |4     |2101     |1.1114603915933179|
+|1201     |atlas:role:1    |role    |atlas    |4     |1101     |1.1114603915933174|
+|1204     |atlas:role:4    |role    |atlas    |4     |1101     |1.1114603915933174|
+|1202     |atlas:role:2    |role    |atlas    |4     |1101     |1.1114603915933174|
+|2302     |ocean:resource:2|resource|ocean    |1     |2101     |1.011260553260284 |
+|2305     |ocean:resource:5|resource|ocean    |1     |2101     |1.011260553260284 |
+|2303     |ocean:resource:3|resource|ocean    |1     |2101     |1.011260553260284 |
+|1303     |atlas:resource:3|resource|atlas    |1     |1101     |1.0112605532602836|
+|1305     |atlas:resource:5|resource|atlas    |1     |1101     |1.0112605532602836|
+|1302     |atlas:resource:2|resource|atlas    |1     |1101     |1.0112605532602836|
+|2101     |ocean:user:1    |user    |ocean    |4     |2101     |0.5388898868331239|
+|2102     |ocean:user:2    |user    |ocean    |1     |2101     |0.5388898868331239|
++---------+----------------+--------+---------+------+---------+------------------+
+only showing top 20 rows
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+GraphX / GraphFrames : 30 sommets comparés, 0 écarts
+
+
+
+
+
+
+
++----------------+---------+------+-------------+
+|id              |tenant_id|degree|frames_degree|
++----------------+---------+------+-------------+
+|atlas:resource:1|atlas    |4     |4            |
+|atlas:resource:2|atlas    |1     |1            |
+|atlas:resource:3|atlas    |1     |1            |
+|atlas:resource:4|atlas    |1     |1            |
+|atlas:resource:5|atlas    |1     |1            |
+|atlas:role:1    |atlas    |4     |4            |
+|atlas:role:2    |atlas    |4     |4            |
+|atlas:role:3    |atlas    |5     |5            |
+|atlas:role:4    |atlas    |4     |4            |
+|atlas:user:1    |atlas    |4     |4            |
+|atlas:user:2    |atlas    |1     |1            |
+|atlas:user:3    |atlas    |1     |1            |
+|atlas:user:4    |atlas    |1     |1            |
+|atlas:user:5    |atlas    |1     |1            |
+|atlas:user:6    |atlas    |1     |1            |
+|ocean:resource:1|ocean    |4     |4            |
+|ocean:resource:2|ocean    |1     |1            |
+|ocean:resource:3|ocean    |1     |1            |
+|ocean:resource:4|ocean    |1     |1            |
+|ocean:resource:5|ocean    |1     |1            |
++----------------+---------+------+-------------+
+only showing top 20 rows
+
+
+
+
+
+
+
+
+
+
+
+
+GraphX secondes (calculs, comparaison et exports) : 354.584261719

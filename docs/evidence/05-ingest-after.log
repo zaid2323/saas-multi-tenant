@@ -1,0 +1,54 @@
+26/11/25 15:46:46 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 15:46:49 INFO SparkContext: Running Spark version 3.5.0
+26/11/25 15:46:49 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 15:46:49 INFO SparkContext: Java version 11.0.32.1
+26/11/25 15:46:49 INFO ResourceUtils: ==============================================================
+26/11/25 15:46:49 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 15:46:49 INFO ResourceUtils: ==============================================================
+26/11/25 15:46:49 INFO SparkContext: Submitted application: 04-05-ingest
+26/11/25 15:46:49 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 15:46:49 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/25 15:46:49 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 15:46:50 INFO SecurityManager: Changing view acls to: root
+26/11/25 15:46:50 INFO SecurityManager: Changing modify acls to: root
+26/11/25 15:46:50 INFO SecurityManager: Changing view acls groups to:
+26/11/25 15:46:50 INFO SecurityManager: Changing modify acls groups to:
+26/11/25 15:46:50 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 15:46:50 INFO Utils: Successfully started service 'sparkDriver' on port 45285.
+26/11/25 15:46:51 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 15:46:51 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 15:46:51 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 15:46:51 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 15:46:51 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 15:46:51 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-7099565e-5b7b-417a-a658-34b5d68cbf7b
+26/11/25 15:46:51 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 15:46:51 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 15:46:51 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/25 15:46:52 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/25 15:46:52 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/spark-kafka.jar at spark://jupyter:45285/jars/spark-kafka.jar with timestamp 1795621609619
+26/11/25 15:46:52 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/spark-token.jar at spark://jupyter:45285/jars/spark-token.jar with timestamp 1795621609619
+26/11/25 15:46:52 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/kafka.jar at spark://jupyter:45285/jars/kafka.jar with timestamp 1795621609619
+26/11/25 15:46:52 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/pool.jar at spark://jupyter:45285/jars/pool.jar with timestamp 1795621609619
+26/11/25 15:46:52 INFO SparkContext: Added file file:///project/jobs/common.py at spark://jupyter:45285/files/common.py with timestamp 1795621609619
+26/11/25 15:46:52 INFO Utils: Copying /project/jobs/common.py to /tmp/spark-a3fb5969-fe93-4a2c-aee4-c24c7355856b/userFiles-55dfb6fb-2501-46a5-899b-fbab043b206b/common.py
+26/11/25 15:46:52 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/25 15:46:52 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 115 ms (0 ms spent in bootstraps)
+26/11/25 15:46:52 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261125154652-0002
+26/11/25 15:46:52 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125154652-0002/0 on worker-20261125154405-worker-2-40867 (worker-2:40867) with 2 core(s)
+26/11/25 15:46:52 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125154652-0002/0 on hostPort worker-2:40867 with 2 core(s), 1024.0 MiB RAM
+26/11/25 15:46:52 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46025.
+26/11/25 15:46:52 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:46025
+26/11/25 15:46:52 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 15:46:53 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 46025, None)
+26/11/25 15:46:53 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:46025 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 46025, None)
+26/11/25 15:46:53 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 46025, None)
+26/11/25 15:46:53 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 46025, None)
+26/11/25 15:46:53 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125154652-0002/0 is now RUNNING
+26/11/25 15:46:55 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/25 15:47:15 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 15:47:18 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 15:47:19 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+26/11/25 15:47:19 WARN AdminClientConfig: These configurations '[key.deserializer, value.deserializer, enable.auto.commit, max.poll.records, auto.offset.reset]' were supplied but are not used yet.
+{"id": "d9d16287-4210-41c0-8f72-8f3dc4e3a453", "runId": "1c6ff4b0-99ea-4f34-a31f-0a77219b83df", "name": "bronze", "timestamp": "2026-11-25T15:47:25.682Z", "batchId": 1, "numInputRows": 2501, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 44.42510258095458, "durationMs": {"addBatch": 38773, "commitOffsets": 846, "getBatch": 75, "latestOffset": 181, "queryPlanning": 11377, "triggerExecution": 56297, "walCommit": 2805}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 1531, "1": 1477, "2": 1492}}, "endOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "latestOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "numInputRows": 2501, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 44.42510258095458, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[file:///project/artifacts/test-lake/bronze/orders_raw]", "numOutputRows": -1}}
+{"id": "1bc22c36-4626-44b8-ad41-e63d4f432094", "runId": "89dafdea-67e4-4d79-8f25-fe82051d7137", "name": "silver", "timestamp": "2026-11-25T15:47:25.667Z", "batchId": 2, "numInputRows": 2501, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 31.6742654508612, "durationMs": {"addBatch": 60286, "commitOffsets": 1114, "getBatch": 1, "latestOffset": 5, "queryPlanning": 10779, "triggerExecution": 78959, "walCommit": 3255}, "eventTime": {"avg": "2026-11-25T14:10:29.015Z", "max": "2026-11-25T16:11:33.400Z", "min": "2026-11-25T13:55:50.967Z", "watermark": "2026-11-25T13:56:43.940Z"}, "stateOperators": [{"operatorName": "dedupeWithinWatermark", "numRowsTotal": 6864, "numRowsUpdated": 2441, "allUpdatesTimeMs": 3677, "numRowsRemoved": 0, "allRemovalsTimeMs": 57, "commitTimeMs": 2759, "memoryUsedBytes": 2501736, "numRowsDroppedByWatermark": 6, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 0, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 54, "stateOnCurrentVersionSizeBytes": 1405800}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 1531, "1": 1477, "2": 1492}}, "endOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "latestOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "numInputRows": 2501, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 31.6742654508612, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[file:///project/artifacts/test-lake/silver/orders_clean]", "numOutputRows": -1}}
+{"id": "1bc22c36-4626-44b8-ad41-e63d4f432094", "runId": "89dafdea-67e4-4d79-8f25-fe82051d7137", "name": "silver", "timestamp": "2026-11-25T15:48:44.659Z", "batchId": 3, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "durationMs": {"addBatch": 4473, "commitOffsets": 608, "getBatch": 0, "latestOffset": 8, "queryPlanning": 196, "triggerExecution": 5955, "walCommit": 646}, "eventTime": {"watermark": "2026-11-25T16:01:33.400Z"}, "stateOperators": [{"operatorName": "dedupeWithinWatermark", "numRowsTotal": 1, "numRowsUpdated": 0, "allUpdatesTimeMs": 370, "numRowsRemoved": 6863, "allRemovalsTimeMs": 498, "commitTimeMs": 1523, "memoryUsedBytes": 1538400, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 4, "loadedMapCacheMissCount": 4, "numDroppedDuplicateRows": 0, "stateOnCurrentVersionSizeBytes": 131768}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "endOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "latestOffset": {"orders": {"0": 2406, "1": 2276, "2": 2319}}, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "FileSink[file:///project/artifacts/test-lake/silver/orders_clean]", "numOutputRows": -1}}
