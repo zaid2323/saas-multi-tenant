@@ -1,0 +1,205 @@
+26/11/25 14:02:38 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 14:02:42 INFO SparkContext: Running Spark version 3.5.0
+26/11/25 14:02:42 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 14:02:42 INFO SparkContext: Java version 11.0.32.1
+26/11/25 14:02:42 INFO ResourceUtils: ==============================================================
+26/11/25 14:02:42 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 14:02:42 INFO ResourceUtils: ==============================================================
+26/11/25 14:02:42 INFO SparkContext: Submitted application: 04-05-observe
+26/11/25 14:02:43 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 14:02:43 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/25 14:02:43 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 14:02:43 INFO SecurityManager: Changing view acls to: root
+26/11/25 14:02:43 INFO SecurityManager: Changing modify acls to: root
+26/11/25 14:02:43 INFO SecurityManager: Changing view acls groups to: 
+26/11/25 14:02:43 INFO SecurityManager: Changing modify acls groups to: 
+26/11/25 14:02:43 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 14:02:44 INFO Utils: Successfully started service 'sparkDriver' on port 42919.
+26/11/25 14:02:44 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 14:02:44 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 14:02:44 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 14:02:44 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 14:02:44 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 14:02:44 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-d0307498-66df-4297-9f72-92134ca2aa0b
+26/11/25 14:02:44 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 14:02:44 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 14:02:45 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/25 14:02:45 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/25 14:02:45 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/spark-kafka.jar at spark://jupyter:42919/jars/spark-kafka.jar with timestamp 1795615362761
+26/11/25 14:02:45 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/spark-token.jar at spark://jupyter:42919/jars/spark-token.jar with timestamp 1795615362761
+26/11/25 14:02:45 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/broker-client.jar at spark://jupyter:42919/jars/broker-client.jar with timestamp 1795615362761
+26/11/25 14:02:45 INFO SparkContext: Added JAR file:///project/artifacts/stream-deps/pool.jar at spark://jupyter:42919/jars/pool.jar with timestamp 1795615362761
+26/11/25 14:02:45 INFO SparkContext: Added file file:///project/jobs/common.py at spark://jupyter:42919/files/common.py with timestamp 1795615362761
+26/11/25 14:02:45 INFO Utils: Copying /project/jobs/common.py to /tmp/spark-ed7d2ce7-d17f-49a3-82ab-def2c81173d3/userFiles-fd810bd3-8340-4bdb-a007-8aac4cf415eb/common.py
+26/11/25 14:02:46 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/25 14:02:46 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 116 ms (0 ms spent in bootstraps)
+26/11/25 14:02:46 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261125140246-0006
+26/11/25 14:02:46 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125140246-0006/0 on worker-20261125134032-worker-2-46457 (worker-2:46457) with 2 core(s)
+26/11/25 14:02:46 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125140246-0006/0 on hostPort worker-2:46457 with 2 core(s), 1024.0 MiB RAM
+26/11/25 14:02:46 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125140246-0006/1 on worker-20261125133946-worker-1-39825 (worker-1:39825) with 2 core(s)
+26/11/25 14:02:46 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125140246-0006/1 on hostPort worker-1:39825 with 2 core(s), 1024.0 MiB RAM
+26/11/25 14:02:46 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43549.
+26/11/25 14:02:46 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:43549
+26/11/25 14:02:46 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 14:02:46 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 43549, None)
+26/11/25 14:02:46 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:43549 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 43549, None)
+26/11/25 14:02:46 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 43549, None)
+26/11/25 14:02:46 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 43549, None)
+26/11/25 14:02:46 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125140246-0006/0 is now RUNNING
+26/11/25 14:02:46 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125140246-0006/1 is now RUNNING
+26/11/25 14:02:48 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/11/25 14:03:08 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 14:03:10 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/11/25 14:03:12 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+-----------------------+
+|payload                                                                                                                                                                                                                                                                                                |topic |partition|offset|kafka_timestamp        |spark_batch_time       |
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+-----------------------+
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000002", "restaurant_id": "R-165", "customer_id": "C-0595", "city": "Casablanca", "status": "CREATED", "amount_mad": 152.8, "items_count": 6, "distance_km": 4.7, "courier_id": "L-0-02", "event_time": "2026-11-25T14:02:50.829136Z"}  |orders|0        |0     |2026-11-25 14:02:50.829|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000002", "restaurant_id": "R-165", "customer_id": "C-0595", "city": "Casablanca", "status": "PICKED_UP", "amount_mad": 152.8, "items_count": 6, "distance_km": 4.7, "courier_id": "L-0-02", "event_time": "2026-11-25T14:02:50.848049Z"}|orders|0        |1     |2026-11-25 14:02:50.848|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000002", "restaurant_id": "R-165", "customer_id": "C-0595", "city": "Casablanca", "status": "DELIVERED", "amount_mad": 152.8, "items_count": 6, "distance_km": 4.7, "courier_id": "L-0-02", "event_time": "2026-11-25T14:02:50.878944Z"}|orders|0        |2     |2026-11-25 14:02:50.879|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000003", "restaurant_id": "R-098", "customer_id": "C-0010", "city": "Tanger", "status": "CREATED", "amount_mad": 85.51, "items_count": 5, "distance_km": 9.7, "courier_id": "L-3-07", "event_time": "2026-11-25T14:02:50.908996Z"}      |orders|0        |3     |2026-11-25 14:02:50.917|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000003", "restaurant_id": "R-098", "customer_id": "C-0010", "city": "Tanger", "status": "PICKED_UP", "amount_mad": 85.51, "items_count": 5, "distance_km": 9.7, "courier_id": "L-3-07", "event_time": "2026-11-25T14:02:50.950966Z"}    |orders|0        |4     |2026-11-25 14:02:50.951|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000003", "restaurant_id": "R-098", "customer_id": "C-0010", "city": "Tanger", "status": "DELIVERED", "amount_mad": 85.51, "items_count": 5, "distance_km": 9.7, "courier_id": "L-3-07", "event_time": "2026-11-25T14:02:50.976574Z"}    |orders|0        |5     |2026-11-25 14:02:50.977|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000004", "restaurant_id": "R-069", "customer_id": "C-0694", "city": "F\u00e8s", "status": "CREATED", "amount_mad": 84.19, "items_count": 2, "distance_km": 8.4, "courier_id": "L-4-12", "event_time": "2026-11-25T14:02:51.004880Z"}    |orders|0        |6     |2026-11-25 14:02:51.005|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000004", "restaurant_id": "R-069", "customer_id": "C-0694", "city": "F\u00e8s", "status": "PICKED_UP", "amount_mad": 84.19, "items_count": 2, "distance_km": 8.4, "courier_id": "L-4-12", "event_time": "2026-11-25T14:02:51.032953Z"}  |orders|0        |7     |2026-11-25 14:02:51.033|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000004", "restaurant_id": "R-069", "customer_id": "C-0694", "city": "F\u00e8s", "status": "CANCELLED", "amount_mad": 84.19, "items_count": 2, "distance_km": 8.4, "courier_id": "L-4-12", "event_time": "2026-11-25T14:02:51.065986Z"}  |orders|0        |8     |2026-11-25 14:02:51.066|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000004", "restaurant_id": "R-069", "customer_id": "C-0694", "city": "F\u00e8s", "status": "CANCELLED", "amount_mad": 84.19, "items_count": 2, "distance_km": 8.4, "courier_id": "L-4-12", "event_time": "2026-11-25T14:02:51.065986Z"}  |orders|0        |9     |2026-11-25 14:02:51.083|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000007", "restaurant_id": "R-030", "customer_id": "C-0495", "city": "Casablanca", "status": "CREATED", "amount_mad": 61.74, "items_count": 5, "distance_km": 0.8, "courier_id": "L-0-10", "event_time": "2026-11-25T14:02:51.233816Z"}  |orders|0        |10    |2026-11-25 14:02:51.234|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000007", "restaurant_id": "R-030", "customer_id": "C-0495", "city": "Casablanca", "status": "PICKED_UP", "amount_mad": 61.74, "items_count": 5, "distance_km": 0.8, "courier_id": "L-0-10", "event_time": "2026-11-25T14:02:51.278880Z"}|orders|0        |11    |2026-11-25 14:02:51.279|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000007", "restaurant_id": "R-030", "customer_id": "C-0495", "city": "Casablanca", "status": "CANCELLED", "amount_mad": 61.74, "items_count": 5, "distance_km": 0.8, "courier_id": "L-0-10", "event_time": "2026-11-25T13:54:18.325625Z"}|orders|0        |12    |2026-11-25 14:02:51.326|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000009", "restaurant_id": "R-163", "customer_id": "C-0322", "city": "Tanger", "status": "CREATED", "amount_mad": 248.42, "items_count": 1, "distance_km": 3.6, "courier_id": "L-3-11", "event_time": "2026-11-25T14:02:51.523919Z"}     |orders|0        |13    |2026-11-25 14:02:51.524|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000009", "restaurant_id": "R-163", "customer_id": "C-0322", "city": "Tanger", "status": "PICKED_UP", "amount_mad": 248.42, "items_count": 1, "distance_km": 3.6, "courier_id": "L-3-11", "event_time": "2026-11-25T14:02:51.573938Z"}   |orders|0        |14    |2026-11-25 14:02:51.574|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000009", "restaurant_id": "R-163", "customer_id": "C-0322", "city": "Tanger", "status": "DELIVERED", "amount_mad": 248.42, "items_count": 1, "distance_km": 3.6, "courier_id": "L-3-11", "event_time": "2026-11-25T14:02:51.623880Z"}   |orders|0        |15    |2026-11-25 14:02:51.624|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000010", "restaurant_id": "R-033", "customer_id": "C-0796", "city": "Tanger", "status": "CREATED", "amount_mad": 256.25, "items_count": 2, "distance_km": 4.4, "courier_id": "L-3-08", "event_time": "2026-11-25T14:02:51.677223Z"}     |orders|0        |16    |2026-11-25 14:02:51.678|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000010", "restaurant_id": "R-033", "customer_id": "C-0796", "city": "Tanger", "status": "PICKED_UP", "amount_mad": 256.25, "items_count": 2, "distance_km": 4.4, "courier_id": "L-3-08", "event_time": "2026-11-25T14:02:51.723843Z"}   |orders|0        |17    |2026-11-25 14:02:51.724|2026-11-25 14:03:17.224|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000010", "restaurant_id": "R-033", "customer_id": "C-0796", "city": "Tanger", "status": "DELIVERED", "amount_mad": 256.25, "items_count": 2, "distance_km": 4.4, "courier_id": "L-3-08", "event_time": "2026-11-25T13:58:20.774119Z"}   |orders|0        |18    |2026-11-25 14:02:51.775|2026-11-25 14:03:17.224|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000017", "restaurant_id": "R-055", "customer_id": "C-0279", "city": "Casablanca", "status": "CREATED", "amount_mad": 65.51, "items_count": 7, "distance_km": 2.8, "courier_id": "L-0-06", "event_time": "2026-11-25T14:02:52.723901Z"}  |orders|0        |19    |2026-11-25 14:02:52.725|2026-11-25 14:03:17.224|
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+-----------------------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++---------+----------+---------+-----+
+|tenant_id|city      |status   |count|
++---------+----------+---------+-----+
+|atlas    |Marrakech |DELIVERED|6    |
+|atlas    |Marrakech |CANCELLED|1    |
+|atlas    |Tanger    |CREATED  |13   |
+|ocean    |Tanger    |CREATED  |11   |
+|ocean    |Marrakech |PICKED_UP|12   |
+|ocean    |Rabat     |CREATED  |5    |
+|atlas    |Fès       |PICKED_UP|14   |
+|ocean    |Fès       |CANCELLED|1    |
+|atlas    |Casablanca|DELIVERED|12   |
+|atlas    |Rabat     |CREATED  |4    |
+|atlas    |Tanger    |CANCELLED|1    |
+|ocean    |Fès       |DELIVERED|7    |
+|atlas    |Tanger    |PICKED_UP|13   |
+|ocean    |Tanger    |CANCELLED|1    |
+|atlas    |Fès       |CANCELLED|3    |
+|ocean    |Casablanca|PICKED_UP|15   |
+|atlas    |Tanger    |DELIVERED|13   |
+|ocean    |Marrakech |DELIVERED|11   |
+|ocean    |Casablanca|CREATED  |10   |
+|ocean    |Fès       |CREATED  |8    |
++---------+----------+---------+-----+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++---------+----+------+-----+
+|tenant_id|city|window|count|
++---------+----+------+-----+
++---------+----+------+-----+
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+----------------------+
+|payload                                                                                                                                                                                                                                                                                                 |topic |partition|offset|kafka_timestamp        |spark_batch_time      |
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+----------------------+
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000095", "restaurant_id": "R-058", "customer_id": "C-0801", "city": "Tanger", "status": "CREATED", "amount_mad": 254.54, "items_count": 2, "distance_km": 7.8, "courier_id": "L-3-10", "event_time": "2026-11-25T14:03:04.429489Z"}      |orders|0        |124   |2026-11-25 14:03:04.44 |2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000095", "restaurant_id": "R-058", "customer_id": "C-0801", "city": "Tanger", "status": "PICKED_UP", "amount_mad": 254.54, "items_count": 2, "distance_km": 7.8, "courier_id": "L-3-10", "event_time": "2026-11-25T14:03:04.474050Z"}    |orders|0        |125   |2026-11-25 14:03:04.478|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000095", "restaurant_id": "R-058", "customer_id": "C-0801", "city": "Tanger", "status": "DELIVERED", "amount_mad": 254.54, "items_count": 2, "distance_km": 7.8, "courier_id": "L-3-10", "event_time": "2026-11-25T14:03:04.523982Z"}    |orders|0        |126   |2026-11-25 14:03:04.527|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000097", "restaurant_id": "R-006", "customer_id": "C-0723", "city": "Rabat", "status": "CREATED", "amount_mad": 40.04, "items_count": 4, "distance_km": 8.1, "courier_id": "L-1-10", "event_time": "2026-11-25T14:03:04.728809Z"}        |orders|0        |127   |2026-11-25 14:03:04.729|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000097", "restaurant_id": "R-006", "customer_id": "C-0723", "city": "Rabat", "status": "PICKED_UP", "amount_mad": 40.04, "items_count": 4, "distance_km": 8.1, "courier_id": "L-1-10", "event_time": "2026-11-25T14:03:04.784412Z"}      |orders|0        |128   |2026-11-25 14:03:04.784|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000097", "restaurant_id": "R-006", "customer_id": "C-0723", "city": "Rabat", "status": "DELIVERED", "amount_mad": 40.04, "items_count": 4, "distance_km": 8.1, "courier_id": "L-1-10", "event_time": "2026-11-25T14:03:04.823987Z"}      |orders|0        |129   |2026-11-25 14:03:04.824|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000099", "restaurant_id": "R-021", "customer_id": "C-0304", "city": "Rabat", "status": "CREATED", "amount_mad": 237.48, "items_count": 2, "distance_km": 7.4, "courier_id": "L-1-01", "event_time": "2026-11-25T14:01:22.023942Z"}       |orders|0        |130   |2026-11-25 14:03:05.029|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000099", "restaurant_id": "R-021", "customer_id": "C-0304", "city": "Rabat", "status": "PICKED_UP", "amount_mad": 237.48, "items_count": 2, "distance_km": 7.4, "courier_id": "L-1-01", "event_time": "2026-11-25T14:03:05.081031Z"}     |orders|0        |131   |2026-11-25 14:03:05.081|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000099", "restaurant_id": "R-021", "customer_id": "C-0304", "city": "Rabat", "status": "DELIVERED", "amount_mad": 237.48, "items_count": 2, "distance_km": 7.4, "courier_id": "L-1-01", "event_time": "2026-11-25T14:03:05.132139Z"}     |orders|0        |132   |2026-11-25 14:03:05.133|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000100", "restaurant_id": "R-096", "customer_id": "C-0425", "city": "Rabat", "status": "CREATED", "amount_mad": 206.35, "items_count": 2, "distance_km": 1.4, "courier_id": "L-1-03", "event_time": "2026-11-25T14:03:05.176095Z"}       |orders|0        |133   |2026-11-25 14:03:05.182|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000100", "restaurant_id": "R-096", "customer_id": "C-0425", "city": "Rabat", "status": "PICKED_UP", "amount_mad": 206.35, "items_count": 2, "distance_km": 1.4, "courier_id": "L-1-03", "event_time": "2026-11-25T14:03:05.224519Z"}     |orders|0        |134   |2026-11-25 14:03:05.229|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000100", "restaurant_id": "R-096", "customer_id": "C-0425", "city": "Rabat", "status": "DELIVERED", "amount_mad": 206.35, "items_count": 2, "distance_km": 1.4, "courier_id": "L-1-03", "event_time": "2026-11-25T14:03:05.275472Z"}     |orders|0        |135   |2026-11-25 14:03:05.277|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000105", "restaurant_id": "R-110", "customer_id": "C-0504", "city": "Casablanca", "status": "CREATED", "amount_mad": 198.08, "items_count": 2, "distance_km": 9.7, "courier_id": "L-0-10", "event_time": "2026-11-25T14:03:05.924737Z"}  |orders|0        |136   |2026-11-25 14:03:05.925|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000105", "restaurant_id": "R-110", "customer_id": "C-0504", "city": "Casablanca", "status": "PICKED_UP", "amount_mad": 198.08, "items_count": 2, "distance_km": 9.7, "courier_id": "L-0-10", "event_time": "2026-11-25T14:03:05.976878Z"}|orders|0        |137   |2026-11-25 14:03:05.977|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000105", "restaurant_id": "R-110", "customer_id": "C-0504", "city": "Casablanca", "status": "CANCELLED", "amount_mad": 198.08, "items_count": 2, "distance_km": 9.7, "courier_id": "L-0-10", "event_time": "2026-11-25T14:03:06.024656Z"}|orders|0        |138   |2026-11-25 14:03:06.028|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000112", "restaurant_id": "R-159", "customer_id": "C-0329", "city": "F\u00e8s", "status": "CREATED", "amount_mad": 277.23, "items_count": 2, "distance_km": 9.4, "courier_id": "L-4-09", "event_time": "2026-11-25T14:03:06.973988Z"}    |orders|0        |139   |2026-11-25 14:03:06.974|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000112", "restaurant_id": "R-159", "customer_id": "C-0329", "city": "F\u00e8s", "status": "PICKED_UP", "amount_mad": 277.23, "items_count": 2, "distance_km": 9.4, "courier_id": "L-4-09", "event_time": "2026-11-25T14:03:07.034794Z"}  |orders|0        |140   |2026-11-25 14:03:07.035|2026-11-25 14:04:03.32|
+|{"tenant_id": "atlas", "order_id": "ORD-1795615356080228009-000000112", "restaurant_id": "R-159", "customer_id": "C-0329", "city": "F\u00e8s", "status": "CANCELLED", "amount_mad": 277.23, "items_count": 2, "distance_km": 9.4, "courier_id": "L-4-09", "event_time": "2026-11-25T14:03:07.086738Z"}  |orders|0        |141   |2026-11-25 14:03:07.087|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000113", "restaurant_id": "R-109", "customer_id": "C-0931", "city": "F\u00e8s", "status": "CREATED", "amount_mad": 221.52, "items_count": 3, "distance_km": 6.6, "courier_id": "L-4-05", "event_time": "2026-11-25T14:03:07.123856Z"}    |orders|0        |142   |2026-11-25 14:03:07.124|2026-11-25 14:04:03.32|
+|{"tenant_id": "ocean", "order_id": "ORD-1795615356080228009-000000113", "restaurant_id": "R-109", "customer_id": "C-0931", "city": "F\u00e8s", "status": "PICKED_UP", "amount_mad": 221.52, "items_count": 3, "distance_km": 6.6, "courier_id": "L-4-05", "event_time": "2026-11-25T13:55:09.180841Z"}  |orders|0        |143   |2026-11-25 14:03:07.181|2026-11-25 14:04:03.32|
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+------+---------+------+-----------------------+----------------------+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++---------+----------+---------+-----+
+|tenant_id|city      |status   |count|
++---------+----------+---------+-----+
+|atlas    |Marrakech |CANCELLED|2    |
+|atlas    |Tanger    |CREATED  |25   |
+|atlas    |Fès       |PICKED_UP|18   |
+|ocean    |Fès       |CANCELLED|1    |
+|atlas    |Marrakech |DELIVERED|11   |
+|ocean    |Tanger    |CREATED  |16   |
+|ocean    |Marrakech |PICKED_UP|23   |
+|ocean    |Rabat     |CREATED  |13   |
+|ocean    |Tanger    |CANCELLED|1    |
+|ocean    |Casablanca|PICKED_UP|24   |
+|ocean    |Casablanca|CREATED  |19   |
+|atlas    |Casablanca|DELIVERED|19   |
+|ocean    |Fès       |DELIVERED|13   |
+|atlas    |Tanger    |PICKED_UP|24   |
+|atlas    |Tanger    |DELIVERED|25   |
+|ocean    |Marrakech |DELIVERED|22   |
+|atlas    |Tanger    |CANCELLED|1    |
+|atlas    |Rabat     |CREATED  |13   |
+|atlas    |Fès       |CANCELLED|4    |
+|ocean    |Fès       |CREATED  |14   |
++---------+----------+---------+-----+
+only showing top 20 rows
+
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++---------+----------+------------------------------------------+-----+
+|tenant_id|city      |window                                    |count|
++---------+----------+------------------------------------------+-----+
+|ocean    |Fès       |{2026-11-25 13:49:00, 2026-11-25 13:50:00}|3    |
+|ocean    |Tanger    |{2026-11-25 13:50:00, 2026-11-25 13:51:00}|1    |
+|ocean    |Tanger    |{2026-11-25 13:52:00, 2026-11-25 13:53:00}|1    |
+|ocean    |Fès       |{2026-11-25 13:50:00, 2026-11-25 13:51:00}|1    |
+|ocean    |Rabat     |{2026-11-25 13:51:00, 2026-11-25 13:52:00}|1    |
+|ocean    |Casablanca|{2026-11-25 13:48:00, 2026-11-25 13:49:00}|2    |
+|atlas    |Fès       |{2026-11-25 13:52:00, 2026-11-25 13:53:00}|1    |
+|atlas    |Rabat     |{2026-11-25 13:49:00, 2026-11-25 13:50:00}|1    |
+|atlas    |Casablanca|{2026-11-25 13:49:00, 2026-11-25 13:50:00}|1    |
++---------+----------+------------------------------------------+-----+
+
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++---------+----+------+-----+
+|tenant_id|city|window|count|
++---------+----+------+-----+
++---------+----+------+-----+
+
+{"id": "f07d952c-a466-4631-b2cd-959c00776d3b", "runId": "57dba734-2bca-477b-a66a-3d5fec25f111", "name": "console_raw", "timestamp": "2026-11-25T14:04:03.307Z", "batchId": 1, "numInputRows": 236, "inputRowsPerSecond": 5.0881807597775, "processedRowsPerSecond": 52.702099151406884, "durationMs": {"addBatch": 1835, "commitOffsets": 1484, "getBatch": 1, "latestOffset": 13, "queryPlanning": 225, "triggerExecution": 4478, "walCommit": 901}, "stateOperators": [], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 124, "1": 93, "2": 82}}, "endOffset": {"orders": {"0": 222, "1": 166, "2": 147}}, "latestOffset": {"orders": {"0": 222, "1": 166, "2": 147}}, "numInputRows": 236, "inputRowsPerSecond": 5.0881807597775, "processedRowsPerSecond": 52.702099151406884, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@3ecf5a53", "numOutputRows": 236}}
+{"id": "def02329-dbf4-4a08-9560-e61cc0596dcc", "runId": "756ceb04-78e5-4c10-9df4-02c470685847", "name": "console_counts", "timestamp": "2026-11-25T14:04:03.777Z", "batchId": 1, "numInputRows": 236, "inputRowsPerSecond": 5.036600721343663, "processedRowsPerSecond": 21.59590043923865, "durationMs": {"addBatch": 8135, "commitOffsets": 1069, "getBatch": 1, "latestOffset": 12, "queryPlanning": 817, "triggerExecution": 10928, "walCommit": 873}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 39, "numRowsUpdated": 36, "allUpdatesTimeMs": 1368, "numRowsRemoved": 0, "allRemovalsTimeMs": 0, "commitTimeMs": 2233, "memoryUsedBytes": 15264, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 8, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 9928}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 124, "1": 93, "2": 82}}, "endOffset": {"orders": {"0": 222, "1": 166, "2": 147}}, "latestOffset": {"orders": {"0": 222, "1": 166, "2": 147}}, "numInputRows": 236, "inputRowsPerSecond": 5.036600721343663, "processedRowsPerSecond": 21.59590043923865, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@3ecf5a53", "numOutputRows": 39}}
+{"id": "e57f4e45-a75d-49b0-b8ea-2d33968514a0", "runId": "e2844342-498b-44d2-be11-cbde7ea1b196", "name": "console_watermark", "timestamp": "2026-11-25T14:04:18.232Z", "batchId": 2, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "durationMs": {"addBatch": 3471, "commitOffsets": 1068, "getBatch": 0, "latestOffset": 1, "queryPlanning": 86, "triggerExecution": 5660, "walCommit": 997}, "eventTime": {"watermark": "2026-11-25T13:53:16.823Z"}, "stateOperators": [{"operatorName": "stateStoreSave", "numRowsTotal": 36, "numRowsUpdated": 0, "allUpdatesTimeMs": 320, "numRowsRemoved": 0, "allRemovalsTimeMs": 621, "commitTimeMs": 3609, "memoryUsedBytes": 12816, "numRowsDroppedByWatermark": 0, "numShufflePartitions": 4, "numStateStoreInstances": 4, "customMetrics": {"loadedMapCacheHitCount": 16, "loadedMapCacheMissCount": 0, "stateOnCurrentVersionSizeBytes": 9616}}], "sources": [{"description": "KafkaV2[Subscribe[orders]]", "startOffset": {"orders": {"0": 222, "1": 165, "2": 147}}, "endOffset": {"orders": {"0": 222, "1": 165, "2": 147}}, "latestOffset": {"orders": {"0": 222, "1": 165, "2": 147}}, "numInputRows": 0, "inputRowsPerSecond": 0.0, "processedRowsPerSecond": 0.0, "metrics": {"avgOffsetsBehindLatest": "0.0", "maxOffsetsBehindLatest": "0", "minOffsetsBehindLatest": "0"}}], "sink": {"description": "org.apache.spark.sql.execution.streaming.ConsoleTable$@3ecf5a53", "numOutputRows": 0}}

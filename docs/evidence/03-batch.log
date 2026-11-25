@@ -1,0 +1,138 @@
+26/11/25 14:04:12 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 14:04:19 INFO SparkContext: Running Spark version 3.5.0
+26/11/25 14:04:19 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 14:04:19 INFO SparkContext: Java version 11.0.32.1
+26/11/25 14:04:19 INFO ResourceUtils: ==============================================================
+26/11/25 14:04:19 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 14:04:19 INFO ResourceUtils: ==============================================================
+26/11/25 14:04:19 INFO SparkContext: Submitted application: 03-DataFrame et SQL
+26/11/25 14:04:19 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 14:04:19 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/25 14:04:19 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 14:04:20 INFO SecurityManager: Changing view acls to: root
+26/11/25 14:04:20 INFO SecurityManager: Changing modify acls to: root
+26/11/25 14:04:20 INFO SecurityManager: Changing view acls groups to: 
+26/11/25 14:04:20 INFO SecurityManager: Changing modify acls groups to: 
+26/11/25 14:04:20 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 14:04:23 INFO Utils: Successfully started service 'sparkDriver' on port 35949.
+26/11/25 14:04:23 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 14:04:23 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 14:04:24 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 14:04:24 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 14:04:24 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 14:04:24 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-407ab727-b8d9-485e-8482-68a312f3d28e
+26/11/25 14:04:24 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 14:04:24 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 14:04:25 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/25 14:04:25 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/25 14:04:25 INFO SparkContext: Added file file:///project/jobs/common.py at spark://jupyter:35949/files/common.py with timestamp 1795615459293
+26/11/25 14:04:25 INFO Utils: Copying /project/jobs/common.py to /tmp/spark-03ee3c6a-6837-4091-bf24-a97725417ef9/userFiles-da8e1a83-3534-4141-a592-627ab95424f0/common.py
+26/11/25 14:04:26 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/25 14:04:26 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 111 ms (0 ms spent in bootstraps)
+26/11/25 14:04:26 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261125140426-0007
+26/11/25 14:04:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125140426-0007/0 on worker-20261125134032-worker-2-46457 (worker-2:46457) with 2 core(s)
+26/11/25 14:04:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125140426-0007/0 on hostPort worker-2:46457 with 2 core(s), 1024.0 MiB RAM
+26/11/25 14:04:26 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125140426-0007/1 on worker-20261125133946-worker-1-39825 (worker-1:39825) with 2 core(s)
+26/11/25 14:04:26 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125140426-0007/1 on hostPort worker-1:39825 with 2 core(s), 1024.0 MiB RAM
+26/11/25 14:04:27 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 38065.
+26/11/25 14:04:27 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:38065
+26/11/25 14:04:27 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 14:04:27 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 38065, None)
+26/11/25 14:04:27 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:38065 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 38065, None)
+26/11/25 14:04:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125140426-0007/0 is now RUNNING
+26/11/25 14:04:27 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125140426-0007/1 is now RUNNING
+26/11/25 14:04:27 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 38065, None)
+26/11/25 14:04:27 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 38065, None)
+26/11/25 14:04:28 INFO SingleEventLogFileWriter: Logging events to file:/project/artifacts/spark-events/app-20261125140426-0007.inprogress
+26/11/25 14:04:30 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
++----------+---------+
+|      city|   ca_mad|
++----------+---------+
+|Casablanca|583403.49|
+|       Fès|575916.75|
+| Marrakech|581443.80|
+|     Rabat|571548.36|
+|    Tanger|571791.19|
++----------+---------+
+
+DataFrame secondes 34.58375563599975
++----------+---------+
+|      city|   ca_mad|
++----------+---------+
+|Casablanca|583403.49|
+|       Fès|575916.75|
+| Marrakech|581443.80|
+|     Rabat|571548.36|
+|    Tanger|571791.19|
++----------+---------+
+
+SQL secondes 9.668431673000214
+== Parsed Logical Plan ==
+'Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull('distance_km) THEN cast(null as string) WHEN ('distance_km < 2) THEN court WHEN ('distance_km <= 5) THEN moyen ELSE long END AS distance_band#168]
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140]
+   +- Join LeftOuter, (restaurant_id#2 = restaurant_id#135)
+      :- Filter ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (distance_km#9 >= cast(0 as double)))
+      :  +- Filter atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)
+      :     +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+      +- ResolvedHint (strategy=broadcast)
+         +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+            +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Analyzed Logical Plan ==
+restaurant_id: string, tenant_id: string, order_id: string, customer_id: string, city: string, status: string, courier_id: string, amount_mad: decimal(12,2), items_count: int, distance_km: double, event_time: timestamp, name: string, category: string, latitude: double, longitude: double, distance_band: string
+Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN cast(null as string) WHEN (distance_km#9 < cast(2 as double)) THEN court WHEN (distance_km#9 <= cast(5 as double)) THEN moyen ELSE long END AS distance_band#168]
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140]
+   +- Join LeftOuter, (restaurant_id#2 = restaurant_id#135)
+      :- Filter ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= cast(cast(0 as decimal(1,0)) as decimal(12,2)))) AND (distance_km#9 >= cast(0 as double)))
+      :  +- Filter atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)
+      :     +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+      +- ResolvedHint (strategy=broadcast)
+         +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+            +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Optimized Logical Plan ==
+Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN null WHEN (distance_km#9 < 2.0) THEN court WHEN (distance_km#9 <= 5.0) THEN moyen ELSE long END AS distance_band#168]
++- Join LeftOuter, (restaurant_id#2 = restaurant_id#135), rightHint=(strategy=broadcast)
+   :- Filter ((isnotnull(amount_mad#7) AND isnotnull(distance_km#9)) AND (atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9) AND ((status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED) AND (amount_mad#7 >= 0.00)) AND (distance_km#9 >= 0.0))))
+   :  +- Relation [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] json
+   +- Project [restaurant_id#135, name#136, category#138, latitude#139, longitude#140]
+      +- Filter isnotnull(restaurant_id#135)
+         +- Relation [restaurant_id#135,name#136,city#137,category#138,latitude#139,longitude#140] json
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Project [restaurant_id#2, tenant_id#0, order_id#1, customer_id#3, city#4, status#5, courier_id#6, amount_mad#7, items_count#8, distance_km#9, event_time#10, name#136, category#138, latitude#139, longitude#140, CASE WHEN isnull(distance_km#9) THEN null WHEN (distance_km#9 < 2.0) THEN court WHEN (distance_km#9 <= 5.0) THEN moyen ELSE long END AS distance_band#168]
+   +- BroadcastHashJoin [restaurant_id#2], [restaurant_id#135], LeftOuter, BuildRight, false
+      :- Filter (((((isnotnull(amount_mad#7) AND isnotnull(distance_km#9)) AND atleastnnonnulls(8, tenant_id#0, order_id#1, restaurant_id#2, city#4, event_time#10, status#5, amount_mad#7, distance_km#9)) AND status#5 IN (CREATED,PICKED_UP,DELIVERED,CANCELLED)) AND (amount_mad#7 >= 0.00)) AND (distance_km#9 >= 0.0))
+      :  +- FileScan json [tenant_id#0,order_id#1,restaurant_id#2,customer_id#3,city#4,status#5,courier_id#6,amount_mad#7,items_count#8,distance_km#9,event_time#10] Batched: false, DataFilters: [isnotnull(amount_mad#7), isnotnull(distance_km#9), atleastnnonnulls(8, tenant_id#0, order_id#1, ..., Format: JSON, Location: InMemoryFileIndex(1 paths)[file:/project/artifacts/test-lake/bronze/history/orders_history.jsonl], PartitionFilters: [], PushedFilters: [IsNotNull(amount_mad), IsNotNull(distance_km), In(status, [CANCELLED,CREATED,DELIVERED,PICKED_UP..., ReadSchema: struct<tenant_id:string,order_id:string,restaurant_id:string,customer_id:string,city:string,statu...
+      +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=345]
+         +- Filter isnotnull(restaurant_id#135)
+            +- FileScan json [restaurant_id#135,name#136,category#138,latitude#139,longitude#140] Batched: false, DataFilters: [isnotnull(restaurant_id#135)], Format: JSON, Location: InMemoryFileIndex(1 paths)[file:/project/artifacts/test-lake/bronze/reference/restaurants.json], PartitionFilters: [], PushedFilters: [IsNotNull(restaurant_id)], ReadSchema: struct<restaurant_id:string,name:string,category:string,latitude:double,longitude:double>
+
++----------+--------+---------------+
+|      city|category|sum(amount_mad)|
++----------+--------+---------------+
+|       Fès|   tacos|      140838.52|
+| Marrakech|   tacos|      143689.86|
+|     Rabat|   tacos|      147026.34|
+|Casablanca|   pizza|      155219.82|
+|     Rabat|marocain|      143558.82|
+| Marrakech|   pizza|      147604.76|
+|    Tanger|marocain|      147018.01|
+|     Rabat|   pizza|      143251.45|
+|Casablanca|   tacos|      151251.76|
+|       Fès|marocain|      139005.47|
+|    Tanger|   tacos|      139583.69|
+|Casablanca|   sushi|      137415.28|
+| Marrakech|   sushi|      149687.60|
+|    Tanger|   sushi|      140478.62|
+|       Fès|   pizza|      152327.12|
+|       Fès|   sushi|      143745.64|
+|     Rabat|   sushi|      137711.75|
+|    Tanger|   pizza|      144710.87|
+| Marrakech|marocain|      140461.58|
+|Casablanca|marocain|      139516.63|
++----------+--------+---------------+
+
+UDF [Row(band='court', count=7044), Row(band='long', count=28246), Row(band='moyen', count=14710)] secondes 17.91164624599969
+Catalyst [Row(band='court', count=7044), Row(band='long', count=28246), Row(band='moyen', count=14710)] secondes 9.637129805000313

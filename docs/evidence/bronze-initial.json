@@ -1,0 +1,25 @@
+{
+  "bronze": 4500,
+  "bronze_unique": 4500,
+  "offsets": {
+    "0": {
+      "first": 0,
+      "last": 1530,
+      "unique": 1531
+    },
+    "1": {
+      "first": 0,
+      "last": 1476,
+      "unique": 1477
+    },
+    "2": {
+      "first": 0,
+      "last": 1491,
+      "unique": 1492
+    }
+  },
+  "kafka_to_bronze_batch_ms_p50_p95": [
+    187558,
+    288784
+  ]
+}

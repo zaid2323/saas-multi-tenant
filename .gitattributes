@@ -1,0 +1,4 @@
+* text=auto
+*.sh text eol=lf
+bin/spark-job text eol=lf
+*.pdf binary

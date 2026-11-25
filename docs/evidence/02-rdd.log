@@ -1,0 +1,58 @@
+26/11/25 13:46:34 INFO SparkContext: Running Spark version 3.5.0
+26/11/25 13:46:34 INFO SparkContext: OS info Linux, 6.6.87.2-microsoft-standard-WSL2, amd64
+26/11/25 13:46:34 INFO SparkContext: Java version 11.0.32.1
+26/11/25 13:46:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/11/25 13:46:34 INFO ResourceUtils: ==============================================================
+26/11/25 13:46:34 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/11/25 13:46:34 INFO ResourceUtils: ==============================================================
+26/11/25 13:46:34 INFO SparkContext: Submitted application: 02-RDD
+26/11/25 13:46:34 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/11/25 13:46:34 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/11/25 13:46:34 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/11/25 13:46:35 INFO SecurityManager: Changing view acls to: root
+26/11/25 13:46:35 INFO SecurityManager: Changing modify acls to: root
+26/11/25 13:46:35 INFO SecurityManager: Changing view acls groups to: 
+26/11/25 13:46:35 INFO SecurityManager: Changing modify acls groups to: 
+26/11/25 13:46:35 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: root; groups with view permissions: EMPTY; users with modify permissions: root; groups with modify permissions: EMPTY
+26/11/25 13:46:36 INFO Utils: Successfully started service 'sparkDriver' on port 40171.
+26/11/25 13:46:36 INFO SparkEnv: Registering MapOutputTracker
+26/11/25 13:46:36 INFO SparkEnv: Registering BlockManagerMaster
+26/11/25 13:46:36 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/11/25 13:46:36 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/11/25 13:46:36 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/11/25 13:46:36 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-9b3f008d-7d5e-4f52-8eaf-fc5e6ed0e99a
+26/11/25 13:46:36 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/11/25 13:46:37 INFO SparkEnv: Registering OutputCommitCoordinator
+26/11/25 13:46:37 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/11/25 13:46:37 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/11/25 13:46:38 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/11/25 13:46:38 INFO TransportClientFactory: Successfully created connection to spark-master/172.19.0.2:7077 after 88 ms (0 ms spent in bootstraps)
+26/11/25 13:46:38 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261125134638-0003
+26/11/25 13:46:38 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125134638-0003/0 on worker-20261125134032-worker-2-46457 (worker-2:46457) with 2 core(s)
+26/11/25 13:46:38 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125134638-0003/0 on hostPort worker-2:46457 with 2 core(s), 1024.0 MiB RAM
+26/11/25 13:46:38 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261125134638-0003/1 on worker-20261125133946-worker-1-39825 (worker-1:39825) with 2 core(s)
+26/11/25 13:46:38 INFO StandaloneSchedulerBackend: Granted executor ID app-20261125134638-0003/1 on hostPort worker-1:39825 with 2 core(s), 1024.0 MiB RAM
+26/11/25 13:46:38 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 39785.
+26/11/25 13:46:38 INFO NettyBlockTransferService: Server created on jupyter 0.0.0.0:39785
+26/11/25 13:46:38 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/11/25 13:46:38 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125134638-0003/1 is now RUNNING
+26/11/25 13:46:38 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, jupyter, 39785, None)
+26/11/25 13:46:38 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261125134638-0003/0 is now RUNNING
+26/11/25 13:46:38 INFO BlockManagerMasterEndpoint: Registering block manager jupyter:39785 with 434.4 MiB RAM, BlockManagerId(driver, jupyter, 39785, None)
+26/11/25 13:46:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, jupyter, 39785, None)
+26/11/25 13:46:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, jupyter, 39785, None)
+26/11/25 13:46:40 INFO SingleEventLogFileWriter: Logging events to file:/project/artifacts/spark-events/app-20261125134638-0003.inprogress
+26/11/25 13:46:42 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+CA par ville [('Casablanca', Decimal('583403.49')), ('Fès', Decimal('575916.75')), ('Marrakech', Decimal('581443.80')), ('Rabat', Decimal('571548.36')), ('Tanger', Decimal('571791.19'))] secondes 30.839806382999996
+Panier moyen [('Casablanca', Decimal('196.76')), ('Fès', Decimal('194.57')), ('Marrakech', Decimal('196.77')), ('Rabat', Decimal('195.27')), ('Tanger', Decimal('194.49'))]
+Top 5 [('R-122', 95), ('R-119', 92), ('R-084', 91), ('R-100', 91), ('R-164', 91)]
+(2) PythonRDD[7] at collect at /project/jobs/rdd.py:14 []
+ |  MapPartitionsRDD[6] at mapPartitions at PythonRDD.scala:160 []
+ |  ShuffledRDD[5] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[4] at reduceByKey at /project/jobs/rdd.py:13 []
+    |  PythonRDD[3] at reduceByKey at /project/jobs/rdd.py:13 []
+    |  PythonRDD[2] at RDD at PythonRDD.scala:53 []
+    |      CachedPartitions: 2; MemorySize: 745.6 KiB; DiskSize: 0.0 B
+    |  file:///project/artifacts/test-lake/bronze/history/orders_history.jsonl MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+    |  file:///project/artifacts/test-lake/bronze/history/orders_history.jsonl HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+Transformations : map, filter, reduceByKey, mapValues. Actions : collect, takeOrdered.

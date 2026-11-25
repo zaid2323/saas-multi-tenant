@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+artifacts/
+dashboard/node_modules/
+dashboard/.next/
+.env
+/Projet SaaS Multi Tenant.pdf

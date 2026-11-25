@@ -1,0 +1,6 @@
+{
+  "name": "saas-lake-dashboard",
+  "private": true,
+  "scripts": {"dev": "next dev", "build": "next build", "start": "next start"},
+  "dependencies": {"next": "15.5.18", "react": "19.1.1", "react-dom": "19.1.1", "pg": "8.16.3"}
+}

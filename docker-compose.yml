@@ -1,0 +1,90 @@
+x-spark: &spark
+  build: .
+  image: saas-lake-spark
+  entrypoint: []
+  volumes:
+    - .:/project
+    - ivy:/root/.ivy2
+  environment:
+    SPARK_LOCAL_HOSTNAME: spark-master
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: saas
+      POSTGRES_PASSWORD: saas-local-password
+      POSTGRES_DB: saas
+    ports: ["127.0.0.1:5432:5432"]
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/01-orders.sql:ro
+  kafka:
+    image: apache/kafka:3.9.1
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+    volumes: [kafka-data:/var/lib/kafka/data]
+    healthcheck:
+      test: ["CMD", "/opt/kafka/bin/kafka-topics.sh", "--bootstrap-server", "localhost:9092", "--list"]
+      interval: 5s
+      timeout: 10s
+      retries: 20
+  topic:
+    image: apache/kafka:3.9.1
+    depends_on:
+      kafka: {condition: service_healthy}
+    entrypoint: ["/opt/kafka/bin/kafka-topics.sh"]
+    command: ["--bootstrap-server", "kafka:9092", "--create", "--if-not-exists", "--topic", "orders", "--partitions", "3", "--replication-factor", "1"]
+  minio:
+    build: {context: ., dockerfile: minio.Dockerfile, target: server}
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: lakeadmin
+      MINIO_ROOT_PASSWORD: lake-local-password
+    ports: ["127.0.0.1:9000:9000", "127.0.0.1:9001:9001"]
+    volumes: [minio-data:/data]
+  mc:
+    build: {context: ., dockerfile: minio.Dockerfile, target: client}
+    depends_on: [minio]
+    volumes: [".:/project"]
+    entrypoint: ["/bin/sh", "-ec", "until mc alias set local http://minio:9000 lakeadmin lake-local-password && mc ready local; do sleep 2; done; mc mb --ignore-existing local/lake; exec mc \"$$@\"", "--"]
+    command: ["ls", "local"]
+  spark-master:
+    <<: *spark
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master", "--host", "spark-master"]
+    ports: ["127.0.0.1:8080:8080"]
+  worker-1:
+    <<: *spark
+    environment: {SPARK_LOCAL_HOSTNAME: worker-1}
+    depends_on: [spark-master]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "--cores", "2", "--memory", "2g", "spark://spark-master:7077"]
+  worker-2:
+    <<: *spark
+    environment: {SPARK_LOCAL_HOSTNAME: worker-2}
+    depends_on: [spark-master]
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "--cores", "2", "--memory", "2g", "spark://spark-master:7077"]
+  jupyter:
+    <<: *spark
+    environment: {SPARK_LOCAL_HOSTNAME: jupyter}
+    depends_on: [worker-1, worker-2]
+    command: ["jupyter", "lab", "--ip=0.0.0.0", "--allow-root", "--no-browser", "--IdentityProvider.token=saas-local"]
+    ports: ["127.0.0.1:8888:8888", "127.0.0.1:4040:4040", "127.0.0.1:4041:4041"]
+  history:
+    <<: *spark
+    environment: {SPARK_HISTORY_OPTS: "-Dspark.history.fs.logDirectory=file:/project/artifacts/spark-events"}
+    command: ["/bin/bash", "-ec", "mkdir -p /project/artifacts/spark-events; exec /opt/spark/bin/spark-class org.apache.spark.deploy.history.HistoryServer"]
+    ports: ["127.0.0.1:18080:18080"]
+volumes:
+  postgres-data:
+  kafka-data:
+  minio-data:
+  ivy:

@@ -1,0 +1,60 @@
++------------+------------+---------+--------+----------+----------+
+|dst         |src         |tenant_id|relation|src_tenant|dst_tenant|
++------------+------------+---------+--------+----------+----------+
+|ocean:role:1|atlas:user:2|atlas    |HAS_ROLE|atlas     |ocean     |
++------------+------------+---------+--------+----------+----------+
+
++---------+--------+-----+
+|tenant_id|    type|count|
++---------+--------+-----+
+|    ocean|resource|    5|
+|    ocean|    role|    4|
+|    ocean|    user|    6|
+|    atlas|resource|    5|
+|    atlas|    user|    6|
+|    atlas|    role|    4|
++---------+--------+-----+
+
++---------+----------+-----+
+|tenant_id|  relation|count|
++---------+----------+-----+
+|    ocean|CAN_ACCESS|    8|
+|    atlas|CAN_ACCESS|    8|
+|    ocean|  HAS_ROLE|    9|
+|    atlas|  HAS_ROLE|    9|
++---------+----------+-----+
+
++---------+------------+------------+----------------+
+|tenant_id|user_id     |role_id     |resource_id     |
++---------+------------+------------+----------------+
+|atlas    |atlas:user:6|atlas:role:3|atlas:resource:4|
+|atlas    |atlas:user:6|atlas:role:3|atlas:resource:1|
+|atlas    |atlas:user:1|atlas:role:3|atlas:resource:4|
+|atlas    |atlas:user:1|atlas:role:3|atlas:resource:1|
+|atlas    |atlas:user:2|atlas:role:3|atlas:resource:4|
+|atlas    |atlas:user:2|atlas:role:3|atlas:resource:1|
+|ocean    |ocean:user:2|ocean:role:3|ocean:resource:4|
+|ocean    |ocean:user:2|ocean:role:3|ocean:resource:1|
+|ocean    |ocean:user:3|ocean:role:4|ocean:resource:5|
+|ocean    |ocean:user:3|ocean:role:4|ocean:resource:1|
+|ocean    |ocean:user:4|ocean:role:1|ocean:resource:2|
+|ocean    |ocean:user:4|ocean:role:1|ocean:resource:1|
+|ocean    |ocean:user:6|ocean:role:3|ocean:resource:4|
+|ocean    |ocean:user:6|ocean:role:3|ocean:resource:1|
+|ocean    |ocean:user:1|ocean:role:4|ocean:resource:5|
+|ocean    |ocean:user:1|ocean:role:4|ocean:resource:1|
+|ocean    |ocean:user:1|ocean:role:3|ocean:resource:4|
+|ocean    |ocean:user:1|ocean:role:3|ocean:resource:1|
+|ocean    |ocean:user:1|ocean:role:1|ocean:resource:2|
+|ocean    |ocean:user:1|ocean:role:1|ocean:resource:1|
++---------+------------+------------+----------------+
+only showing top 20 rows
+
++---------+----------------+---------------------------------+------+
+|tenant_id|id              |reason                           |metric|
++---------+----------------+---------------------------------+------+
+|ocean    |ocean:user:1    |Au moins 3 rôles                 |4     |
+|atlas    |atlas:user:1    |Au moins 3 rôles                 |4     |
+|ocean    |ocean:resource:1|Au moins 5 utilisateurs distincts|6     |
+|atlas    |atlas:resource:1|Au moins 5 utilisateurs distincts|6     |
++---------+----------------+---------------------------------+------+

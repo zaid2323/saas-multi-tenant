@@ -1,0 +1,38 @@
+#!/bin/bash
+set -euo pipefail
+cd /project
+mkdir -p artifacts/spark-events
+packages=org.apache.hadoop:hadoop-aws:3.3.4
+packages+=,org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.5
+packages+=,io.delta:delta-spark_2.12:3.3.2
+if [[ "$1" == "graph.py" ]]; then
+  packages+=,io.graphframes:graphframes-spark3_2.12:0.9.3
+fi
+args=(
+  --master spark://spark-master:7077
+  --packages "$packages"
+  --repositories https://repo.maven.apache.org/maven2
+  --conf spark.driver.host=jupyter
+  --conf spark.driver.bindAddress=0.0.0.0
+  --conf "spark.cores.max=${SPARK_JOB_CORES:-4}"
+  --conf spark.executor.cores=2
+  --conf spark.sql.shuffle.partitions=4
+  --conf spark.sql.session.timeZone=UTC
+  --conf spark.eventLog.enabled=true
+  --conf spark.eventLog.dir=file:/project/artifacts/spark-events
+  --conf spark.sql.extensions=io.delta.sql.DeltaSparkSessionExtension
+  --conf spark.sql.catalog.spark_catalog=org.apache.spark.sql.delta.catalog.DeltaCatalog
+  --conf spark.hadoop.fs.s3a.endpoint=http://minio:9000
+  --conf spark.hadoop.fs.s3a.endpoint.region=us-east-1
+  --conf spark.hadoop.fs.s3a.path.style.access=true
+  --conf spark.hadoop.fs.s3a.connection.ssl.enabled=false
+  --conf spark.hadoop.fs.s3a.access.key=lakeadmin
+  --conf spark.hadoop.fs.s3a.secret.key=lake-local-password
+  --conf spark.hadoop.fs.s3a.aws.credentials.provider=org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider
+)
+if [[ "$1" == "graphx" ]]; then
+  exec /opt/spark/bin/spark-shell "${args[@]}" -i /project/jobs/graphx.scala </dev/null
+fi
+job=$1
+shift
+exec /opt/spark/bin/spark-submit "${args[@]}" --py-files /project/jobs/common.py "/project/jobs/$job" "$@"
