@@ -3,6 +3,7 @@ from collections import Counter, defaultdict
 from decimal import Decimal
 import json
 from pathlib import Path
+import argparse
 from xml.sax.saxutils import escape
 
 from reportlab.lib import colors
@@ -12,9 +13,14 @@ from reportlab.lib.units import cm
 from reportlab.graphics.shapes import Circle, Drawing, Line, String
 from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
+parser = argparse.ArgumentParser()
+parser.add_argument("--jalon-2", metavar="LOGO", type=Path, help="Générer le rapport du jalon 2 avec ce logo")
+options = parser.parse_args()
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
-EVIDENCE = ROOT / "docs" / "evidence"
+def evidence_path(name):
+    batch = ROOT / "jalon-1" / "evidence" / name
+    return batch if batch.is_file() else ROOT / "jalon-2" / "evidence" / name
 styles = getSampleStyleSheet()
 styles.add(ParagraphStyle(name="CaptionCentered", parent=styles["Normal"], alignment=TA_CENTER, fontSize=9))
 styles["BodyText"].fontSize = 10.5
@@ -47,7 +53,7 @@ def table(rows):
 
 
 def evidence(name, caption):
-    location = EVIDENCE / name
+    location = evidence_path(name)
     if location.exists():
         image = Image(str(location))
         image._restrictSize(16 * cm, 7 * cm)
@@ -57,13 +63,13 @@ def evidence(name, caption):
 
 
 def has_proof(name):
-    return (EVIDENCE / name).is_file()
+    return (evidence_path(name)).is_file()
 
 
 def excerpt(name, starts, limit=5):
     file = ARTIFACTS / name
     if not file.exists():
-        file = EVIDENCE / name
+        file = evidence_path(name)
     if file.exists():
         encoding = "utf-16" if file.read_bytes().startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8-sig"
         lines = [line.strip() for line in file.read_text(encoding=encoding, errors="replace").splitlines()
@@ -134,6 +140,24 @@ excerpt("03-batch.log", ("DataFrame secondes", "SQL secondes", "UDF", "Catalyst"
 evidence("sql-dag.png", "DAG et stages DataFrame")
 story.append(PageBreak())
 
+if options.jalon_2:
+    story.clear()
+    logo = Image(str(options.jalon_2))
+    logo._restrictSize(16 * cm, 3.5 * cm)
+    story.extend([logo, Spacer(1, 3 * cm)])
+    title("Rapport du jalon 2")
+    story.append(Spacer(1, .7 * cm))
+    title("Plateforme Big Data pour un SaaS multi-tenant")
+    for line in (
+        "Analyse des activités en temps réel avec Apache Spark, Kafka, GraphX et GraphFrames",
+        "Écosystème Big Data 2 · 5e année EMSI",
+        "Réalisé par Zaid Sahri et Hicham Lamkhalkhal",
+        "Année universitaire 2026–2027",
+    ):
+        story.append(Spacer(1, .55 * cm))
+        story.append(Paragraph(escape(line), styles["CaptionCentered"]))
+    story.append(PageBreak())
+
 title("Streaming et fiabilité")
 section("4. Kafka vers Structured Streaming")
 body("La source Kafka alimente une table logique non bornée. Les requêtes la transforment par micro-batches "
@@ -146,7 +170,7 @@ body("Un watermark de dix minutes suit le maximum d’event_time observé. Si le
      "de 12 h 10 UTC. Le payload demeure en Bronze. La sonde late-event.py produit trois lots et permet "
      "de confronter l’offset publié aux métriques du watermark.")
 if has_proof("late-event.json"):
-    late = json.loads((EVIDENCE / "late-event.json").read_text(encoding="utf-8"))
+    late = json.loads((evidence_path("late-event.json")).read_text(encoding="utf-8"))
     body(f"La sonde réelle à l’offset {late['offset']} de la partition {late['partition']} porte une heure "
          f"d’événement de {late['event_time'][11:19]} UTC, quinze minutes derrière le maximum "
          f"de {late['max_event_time'][11:19]} UTC. Le watermark à {late['previous_watermark'][11:19]} UTC "
@@ -166,7 +190,7 @@ body("Kafka peut rejouer les offsets. Le checkpoint mémorise les offsets et l�
      "pas la reprise. La rétention Kafka doit couvrir la durée d’arrêt.")
 body("Le protocole suspend la consommation pendant 120 secondes, compare les comptes avant et après "
      "et contrôle l’unicité des clés Silver ainsi que la continuité des offsets Bronze.")
-bronze_initial = EVIDENCE / "bronze-initial.json"
+bronze_initial = evidence_path("bronze-initial.json")
 if bronze_initial.exists():
     initial = json.loads(bronze_initial.read_text(encoding="utf-8"))
     body(f"Le lot initial contient {initial['bronze']} messages Bronze et {initial['bronze_unique']} offsets "
@@ -174,7 +198,9 @@ if bronze_initial.exists():
          f"(p50, p95) valent {initial['kafka_to_bronze_batch_ms_p50_p95']} ms. "
          "Ils incluent l’attente des messages produits avant le démarrage de ce job.")
 for name in ("before", "after"):
-    file = (ARTIFACTS if (ARTIFACTS / f"recovery-{name}.json").exists() else EVIDENCE) / f"recovery-{name}.json"
+    file = ARTIFACTS / f"recovery-{name}.json"
+    if not file.is_file():
+        file = evidence_path(f"recovery-{name}.json")
     if file.exists():
         data = json.loads(file.read_text(encoding="utf-8-sig"))
         body(f"Mesure {name} : {data['bronze']} enregistrements Bronze, {data['silver']} enregistrements Silver.")
@@ -244,7 +270,18 @@ pending = [label for name, label in [
 ] if not has_proof(name)]
 if pending:
     body("Vérifications restantes : " + ", ".join(pending) + ".")
-document = SimpleDocTemplate(str(ROOT / "docs" / "Rapport.pdf"), title="Plateforme Big Data pour un SaaS multi-tenant")
+if options.jalon_2:
+    section("Difficultés rencontrées")
+    body("Docker a signalé des erreurs d’entrée-sortie après saturation du disque C:. Le redémarrage de WSL "
+         "a permis de retrouver les checkpoints. MinIO et mc ont été compilés sur D:. Delta 3.3.2 a été "
+         "validé avec Spark 3.5.5 après un échec sur Spark 3.5.0. Le script Scala a été chargé explicitement "
+         "dans Spark Shell pour exécuter GraphX et vérifier les degrés.")
+    destination = ROOT / "jalon-2" / "report" / "Rapport-Jalon-2.pdf"
+    destination.parent.mkdir(parents=True, exist_ok=True)
+else:
+    destination = ROOT / "docs" / "Rapport.pdf"
+document = SimpleDocTemplate(str(destination), title="Plateforme Big Data pour un SaaS multi-tenant",
+                             author="Zaid Sahri et Hicham Lamkhalkhal")
 
 
 def footer(canvas, doc):

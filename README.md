@@ -115,8 +115,15 @@ Pour tester un événement provenant du SaaS, lancer `docker compose exec -T jup
 | 7–9 min | Motifs, isolement des tenants, degrés et PageRank |
 | 9–10 min | Navigation dans le tableau de bord et limites |
 
-Les exemples de commandes utilisent PowerShell. Voir le [rapport PDF](docs/Rapport.pdf) pour les réponses théoriques et les résultats disponibles.
+## Organisation des livrables
 
-Les [preuves d’exécution](docs/evidence/) incluent les interfaces Spark, les journaux et le plan physique. Le batch initial, la reprise Kafka et la comparaison GraphFrames–GraphX ont été testés sur deux workers Spark 3.5.0 avec Scala 2.13 et un système de fichiers partagé. Delta 3.3.2 a été validé avec Spark 3.5.5 et Scala 2.12, les versions de l’image cible. Conserver cette version de Spark pour le pipeline Delta.
+| Jalon | Code | Preuves | Rapport PDF |
+|---|---|---|---|
+| 1 · Cluster, RDD et Spark SQL | [src](jalon-1/src/) | [evidence](jalon-1/evidence/) | [Rapport du jalon 1](jalon-1/report/Rapport-Jalon-1.pdf) |
+| 2 · Streaming, reprise et graphes | [src](jalon-2/src/) | [evidence](jalon-2/evidence/) | [Rapport du jalon 2](jalon-2/report/Rapport-Jalon-2.pdf) |
 
-Pour recréer le rapport, générer l’historique avec la graine par défaut, installer ReportLab, puis lancer `python docs/build_report.py`.
+La configuration Docker Compose et le générateur sont à la racine. `bin/spark-job` sélectionne le script dans le dossier du jalon concerné. Le tableau de bord Next.js se trouve dans `dashboard/`. Les exemples de commandes utilisent PowerShell.
+
+Le [rapport complet](docs/Rapport.pdf) regroupe les six parties. Le batch initial, la reprise Kafka et la comparaison GraphFrames–GraphX ont été testés sur deux workers Spark 3.5.0 avec Scala 2.13 et un système de fichiers partagé. Delta 3.3.2 a été validé avec Spark 3.5.5 et Scala 2.12, les versions de l’image cible. Conserver cette version de Spark pour le pipeline Delta.
+
+Pour recréer le rapport complet, générer l’historique avec la graine par défaut, installer ReportLab, puis lancer `python docs/build_report.py`. Pour générer le PDF du jalon 2, ajouter `--jalon-2 chemin/vers/logo.png`.

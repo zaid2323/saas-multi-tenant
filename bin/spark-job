@@ -31,10 +31,15 @@ args=(
   --conf spark.hadoop.fs.s3a.aws.credentials.provider=org.apache.hadoop.fs.s3a.SimpleAWSCredentialsProvider
 )
 if [[ "$1" == "graphx" ]]; then
-  printf ':load /project/jobs/graphx.scala\nSystem.exit(1)\n' |
+  printf ':load /project/jalon-2/src/graphx.scala\nSystem.exit(1)\n' |
     /opt/spark/bin/spark-shell "${args[@]}" --name 06-GraphX
   exit $?
 fi
 job=$1
 shift
-exec /opt/spark/bin/spark-submit "${args[@]}" --py-files /project/jobs/common.py "/project/jobs/$job" "$@"
+case "$job" in
+  cluster.py|rdd.py|batch.py) source_dir=/project/jalon-1/src ;;
+  stream.py|recovery.py|graph.py|export.py) source_dir=/project/jalon-2/src ;;
+  *) source_dir=/project/jobs ;;
+esac
+exec /opt/spark/bin/spark-submit "${args[@]}" --py-files /project/jobs/common.py "$source_dir/$job" "$@"
