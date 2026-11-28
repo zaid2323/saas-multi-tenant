@@ -1,0 +1,74 @@
+[
+  {
+    "Name": "saas-check-history-1",
+    "Service": "history",
+    "Image": "spark_image:latest",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "4040/tcp, 7077/tcp, 8080/tcp, 18080/tcp"
+  },
+  {
+    "Name": "saas-check-jupyter-1",
+    "Service": "jupyter",
+    "Image": "spark_image:latest",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "4040/tcp, 7077/tcp, 8080/tcp"
+  },
+  {
+    "Name": "saas-check-kafka-1",
+    "Service": "kafka",
+    "Image": "apache/kafka:3.9.1",
+    "State": "running",
+    "Health": "starting",
+    "ExitCode": 0,
+    "Ports": "9092/tcp"
+  },
+  {
+    "Name": "saas-check-minio-1",
+    "Service": "minio",
+    "Image": "ubuntu:22.04",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "127.0.0.1:9000-9001->9000-9001/tcp"
+  },
+  {
+    "Name": "saas-check-spark-master-1",
+    "Service": "spark-master",
+    "Image": "spark_image:latest",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "0.0.0.0:4040->4040/tcp, [::]:4040->4040/tcp, 0.0.0.0:7077->7077/tcp, [::]:7077->7077/tcp, 127.0.0.1:18081->8080/tcp"
+  },
+  {
+    "Name": "saas-check-topic-1",
+    "Service": "topic",
+    "Image": "apache/kafka:3.9.1",
+    "State": "exited",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": ""
+  },
+  {
+    "Name": "saas-check-worker-1-1",
+    "Service": "worker-1",
+    "Image": "spark_image:latest",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "4040/tcp, 7077/tcp, 8080/tcp"
+  },
+  {
+    "Name": "saas-check-worker-2-1",
+    "Service": "worker-2",
+    "Image": "spark_image:latest",
+    "State": "running",
+    "Health": "",
+    "ExitCode": 0,
+    "Ports": "4040/tcp, 7077/tcp, 8080/tcp"
+  }
+]

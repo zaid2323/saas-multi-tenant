@@ -175,7 +175,7 @@ if has_proof("late-event.json"):
          f"d’événement de {late['event_time'][11:19]} UTC, quinze minutes derrière le maximum "
          f"de {late['max_event_time'][11:19]} UTC. Le watermark à {late['previous_watermark'][11:19]} UTC "
          "a écarté la ligne Silver. Bronze a conservé le message.")
-evidence("stream-console.png", "Micro-batches du sink console")
+evidence("stream-console.png", "Micro-batches du sink console dans le terminal JupyterLab")
 
 section("5. Pipeline de production")
 body("Le nettoyage valide les champs indispensables et déduplique par tenant, commande et statut. "
@@ -211,7 +211,7 @@ if has_proof("recovery-after.json") and has_proof("kafka-end-offsets.txt"):
          "augmentés d’une unité. La reprise a traité 2 501 enregistrements supplémentaires. "
          "Les groupes Spark n’avaient aucun offset Kafka validé dans la sortie de l’outil Kafka.")
 if has_proof("delta-history.png"):
-    evidence("delta-history.png", "Historique Delta Gold")
+    evidence("delta-history.png", "Résultat de DESCRIBE HISTORY dans le terminal JupyterLab")
 elif has_proof("05-delta-history.log"):
     body("Le journal 05-delta-history.log contient les données Gold et le résultat de DESCRIBE HISTORY "
          "validés avec Spark 3.5.5 et Delta 3.3.2.")
