@@ -105,16 +105,6 @@ Le tableau de bord local est sur http://localhost:3000. Relancer l’export Spar
 
 Pour tester un événement provenant du SaaS, lancer `docker compose exec -T jupyter python -u bin/outbox.py` puis créer une commande dans le tableau de bord. PostgreSQL 16 enregistre le statut initial et l’événement ensemble. Le relais le publie sur Kafka après commit. Il peut le renvoyer après une panne entre publication et suppression de l’outbox. Silver déduplique ces répétitions dans la limite du watermark. Le générateur produit le cycle de vie complet pour les KPI.
 
-## Soutenance de dix minutes
-
-| Temps | Démonstration |
-|---|---|
-| 0–2 min | Architecture, deux Workers, partitions Kafka et bucket MinIO |
-| 2–4 min | Chiffre d’affaires batch, DAG et stratégie de jointure |
-| 4–7 min | Micro-batches, watermark, reprise et historique Delta |
-| 7–9 min | Motifs, isolement des tenants, degrés et PageRank |
-| 9–10 min | Navigation dans le tableau de bord et limites |
-
 ## Organisation des livrables
 
 | Jalon | Code | Preuves | Rapport PDF |
@@ -124,6 +114,4 @@ Pour tester un événement provenant du SaaS, lancer `docker compose exec -T jup
 
 La configuration Docker Compose et le générateur sont à la racine. `bin/spark-job` sélectionne le script dans le dossier du jalon concerné. Le tableau de bord Next.js se trouve dans `dashboard/`. Les exemples de commandes utilisent PowerShell.
 
-Le [rapport complet](docs/Rapport.pdf) regroupe les six parties. Le batch initial, la reprise Kafka et la comparaison GraphFrames–GraphX ont été testés sur deux workers Spark 3.5.0 avec Scala 2.13 et un système de fichiers partagé. Delta 3.3.2 a été validé avec Spark 3.5.5 et Scala 2.12, les versions de l’image cible. Conserver cette version de Spark pour le pipeline Delta.
-
-Pour recréer le rapport complet, générer l’historique avec la graine par défaut, installer ReportLab, puis lancer `python docs/build_report.py`. Pour générer le PDF du jalon 2, ajouter `--jalon-2 chemin/vers/logo.png`.
+Le batch initial, la reprise Kafka et la comparaison GraphFrames–GraphX ont été testés sur deux workers Spark 3.5.0 avec Scala 2.13 et un système de fichiers partagé. Delta 3.3.2 a été validé avec Spark 3.5.5 et Scala 2.12, les versions de l’image cible. Conserver cette version de Spark pour le pipeline Delta.
